@@ -1497,7 +1497,9 @@ const CONTENT = {
       "pt": "eu dou",
       "es": "DAR · yo",
       "note": "Presente do indicativo: dar. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "dou"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DAR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -1507,7 +1509,9 @@ const CONTENT = {
       "pt": "tu dás",
       "es": "DAR · tú",
       "note": "Presente do indicativo: dar. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "dás"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DAR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -1517,7 +1521,9 @@ const CONTENT = {
       "pt": "ele dá",
       "es": "DAR · él/ella",
       "note": "Presente do indicativo: dar. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "dá"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DAR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -1527,7 +1533,9 @@ const CONTENT = {
       "pt": "nós damos",
       "es": "DAR · nosotros",
       "note": "Presente do indicativo: dar. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "damos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DAR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -1537,7 +1545,9 @@ const CONTENT = {
       "pt": "eles dão",
       "es": "DAR · ellos/ellas",
       "note": "Presente do indicativo: dar. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "dão"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DAR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -1547,7 +1557,9 @@ const CONTENT = {
       "pt": "eu digo",
       "es": "DECIR · yo",
       "note": "Presente do indicativo: dizer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "digo"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DIZER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -1557,7 +1569,9 @@ const CONTENT = {
       "pt": "tu dizes",
       "es": "DECIR · tú",
       "note": "Presente do indicativo: dizer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "dizes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DIZER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -1567,7 +1581,9 @@ const CONTENT = {
       "pt": "ele diz",
       "es": "DECIR · él/ella",
       "note": "Presente do indicativo: dizer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "diz"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DIZER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -1577,7 +1593,9 @@ const CONTENT = {
       "pt": "nós dizemos",
       "es": "DECIR · nosotros",
       "note": "Presente do indicativo: dizer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "dizemos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DIZER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -1587,7 +1605,9 @@ const CONTENT = {
       "pt": "eles dizem",
       "es": "DECIR · ellos/ellas",
       "note": "Presente do indicativo: dizer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "dizem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DIZER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -1597,7 +1617,9 @@ const CONTENT = {
       "pt": "eu estou",
       "es": "ESTAR · yo",
       "note": "Presente do indicativo: estar. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "estou"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «ESTAR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -1607,7 +1629,9 @@ const CONTENT = {
       "pt": "tu estás",
       "es": "ESTAR · tú",
       "note": "Presente do indicativo: estar. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "estás"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «ESTAR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -1617,7 +1641,9 @@ const CONTENT = {
       "pt": "ele está",
       "es": "ESTAR · él/ella",
       "note": "Presente do indicativo: estar. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "está"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «ESTAR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -1627,7 +1653,9 @@ const CONTENT = {
       "pt": "nós estamos",
       "es": "ESTAR · nosotros",
       "note": "Presente do indicativo: estar. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "estamos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «ESTAR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -1637,7 +1665,9 @@ const CONTENT = {
       "pt": "eles estão",
       "es": "ESTAR · ellos/ellas",
       "note": "Presente do indicativo: estar. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "estão"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «ESTAR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -1647,7 +1677,9 @@ const CONTENT = {
       "pt": "eu faço",
       "es": "HACER · yo",
       "note": "Presente do indicativo: fazer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "faço"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «FAZER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -1657,7 +1689,9 @@ const CONTENT = {
       "pt": "tu fazes",
       "es": "HACER · tú",
       "note": "Presente do indicativo: fazer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "fazes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «FAZER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -1667,7 +1701,9 @@ const CONTENT = {
       "pt": "ele faz",
       "es": "HACER · él/ella",
       "note": "Presente do indicativo: fazer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "faz"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «FAZER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -1677,7 +1713,9 @@ const CONTENT = {
       "pt": "nós fazemos",
       "es": "HACER · nosotros",
       "note": "Presente do indicativo: fazer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "fazemos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «FAZER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -1687,7 +1725,9 @@ const CONTENT = {
       "pt": "eles fazem",
       "es": "HACER · ellos/ellas",
       "note": "Presente do indicativo: fazer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "fazem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «FAZER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -1697,7 +1737,9 @@ const CONTENT = {
       "pt": "eu vou",
       "es": "IR · yo",
       "note": "Presente do indicativo: ir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vou"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «IR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -1707,7 +1749,9 @@ const CONTENT = {
       "pt": "tu vais",
       "es": "IR · tú",
       "note": "Presente do indicativo: ir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vais"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «IR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -1717,7 +1761,9 @@ const CONTENT = {
       "pt": "ele vai",
       "es": "IR · él/ella",
       "note": "Presente do indicativo: ir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vai"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «IR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -1727,7 +1773,9 @@ const CONTENT = {
       "pt": "nós vamos",
       "es": "IR · nosotros",
       "note": "Presente do indicativo: ir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vamos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «IR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -1737,7 +1785,9 @@ const CONTENT = {
       "pt": "eles vão",
       "es": "IR · ellos/ellas",
       "note": "Presente do indicativo: ir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vão"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «IR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -1747,7 +1797,9 @@ const CONTENT = {
       "pt": "eu leio",
       "es": "LEER · yo",
       "note": "Presente do indicativo: ler. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "leio"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «LER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -1757,7 +1809,9 @@ const CONTENT = {
       "pt": "tu lês",
       "es": "LEER · tú",
       "note": "Presente do indicativo: ler. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "lês"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «LER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -1767,7 +1821,9 @@ const CONTENT = {
       "pt": "ele lê",
       "es": "LEER · él/ella",
       "note": "Presente do indicativo: ler. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "lê"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «LER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -1777,7 +1833,9 @@ const CONTENT = {
       "pt": "nós lemos",
       "es": "LEER · nosotros",
       "note": "Presente do indicativo: ler. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "lemos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «LER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -1787,7 +1845,9 @@ const CONTENT = {
       "pt": "eles leem",
       "es": "LEER · ellos/ellas",
       "note": "Presente do indicativo: ler. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "leem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «LER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -1797,7 +1857,9 @@ const CONTENT = {
       "pt": "eu posso",
       "es": "PODER · yo",
       "note": "Presente do indicativo: poder. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "posso"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PODER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -1807,7 +1869,9 @@ const CONTENT = {
       "pt": "tu podes",
       "es": "PODER · tú",
       "note": "Presente do indicativo: poder. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "podes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PODER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -1817,7 +1881,9 @@ const CONTENT = {
       "pt": "ele pode",
       "es": "PODER · él/ella",
       "note": "Presente do indicativo: poder. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "pode"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PODER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -1827,7 +1893,9 @@ const CONTENT = {
       "pt": "nós podemos",
       "es": "PODER · nosotros",
       "note": "Presente do indicativo: poder. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "podemos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PODER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -1837,7 +1905,9 @@ const CONTENT = {
       "pt": "eles podem",
       "es": "PODER · ellos/ellas",
       "note": "Presente do indicativo: poder. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "podem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PODER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -1847,7 +1917,9 @@ const CONTENT = {
       "pt": "eu ponho",
       "es": "PONER · yo",
       "note": "Presente do indicativo: pôr. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "ponho"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PÔR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -1857,7 +1929,9 @@ const CONTENT = {
       "pt": "tu pões",
       "es": "PONER · tú",
       "note": "Presente do indicativo: pôr. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "pões"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PÔR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -1867,7 +1941,9 @@ const CONTENT = {
       "pt": "ele põe",
       "es": "PONER · él/ella",
       "note": "Presente do indicativo: pôr. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "põe"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PÔR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -1877,7 +1953,9 @@ const CONTENT = {
       "pt": "nós pomos",
       "es": "PONER · nosotros",
       "note": "Presente do indicativo: pôr. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "pomos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PÔR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -1887,7 +1965,9 @@ const CONTENT = {
       "pt": "eles põem",
       "es": "PONER · ellos/ellas",
       "note": "Presente do indicativo: pôr. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "põem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PÔR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -1897,7 +1977,9 @@ const CONTENT = {
       "pt": "eu quero",
       "es": "QUERER · yo",
       "note": "Presente do indicativo: querer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "quero"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «QUERER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -1907,7 +1989,9 @@ const CONTENT = {
       "pt": "tu queres",
       "es": "QUERER · tú",
       "note": "Presente do indicativo: querer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "queres"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «QUERER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -1917,7 +2001,9 @@ const CONTENT = {
       "pt": "ele quer",
       "es": "QUERER · él/ella",
       "note": "Presente do indicativo: querer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "quer"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «QUERER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -1927,7 +2013,9 @@ const CONTENT = {
       "pt": "nós queremos",
       "es": "QUERER · nosotros",
       "note": "Presente do indicativo: querer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "queremos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «QUERER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -1937,7 +2025,9 @@ const CONTENT = {
       "pt": "eles querem",
       "es": "QUERER · ellos/ellas",
       "note": "Presente do indicativo: querer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "querem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «QUERER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -1947,7 +2037,9 @@ const CONTENT = {
       "pt": "eu rio",
       "es": "REÍR · yo",
       "note": "Presente do indicativo: rir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "rio"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «RIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -1957,7 +2049,9 @@ const CONTENT = {
       "pt": "tu ris",
       "es": "REÍR · tú",
       "note": "Presente do indicativo: rir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "ris"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «RIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -1967,7 +2061,9 @@ const CONTENT = {
       "pt": "ele ri",
       "es": "REÍR · él/ella",
       "note": "Presente do indicativo: rir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "ri"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «RIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -1977,7 +2073,9 @@ const CONTENT = {
       "pt": "nós rimos",
       "es": "REÍR · nosotros",
       "note": "Presente do indicativo: rir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "rimos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «RIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -1987,7 +2085,9 @@ const CONTENT = {
       "pt": "eles riem",
       "es": "REÍR · ellos/ellas",
       "note": "Presente do indicativo: rir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "riem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «RIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -1997,7 +2097,9 @@ const CONTENT = {
       "pt": "eu sei",
       "es": "SABER · yo",
       "note": "Presente do indicativo: saber. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sei"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SABER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2007,7 +2109,9 @@ const CONTENT = {
       "pt": "tu sabes",
       "es": "SABER · tú",
       "note": "Presente do indicativo: saber. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sabes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SABER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2017,7 +2121,9 @@ const CONTENT = {
       "pt": "ele sabe",
       "es": "SABER · él/ella",
       "note": "Presente do indicativo: saber. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sabe"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SABER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2027,7 +2133,9 @@ const CONTENT = {
       "pt": "nós sabemos",
       "es": "SABER · nosotros",
       "note": "Presente do indicativo: saber. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sabemos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SABER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2037,7 +2145,9 @@ const CONTENT = {
       "pt": "eles sabem",
       "es": "SABER · ellos/ellas",
       "note": "Presente do indicativo: saber. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sabem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SABER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2047,7 +2157,9 @@ const CONTENT = {
       "pt": "eu saio",
       "es": "SALIR · yo",
       "note": "Presente do indicativo: sair. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "saio"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SAIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2057,7 +2169,9 @@ const CONTENT = {
       "pt": "tu sais",
       "es": "SALIR · tú",
       "note": "Presente do indicativo: sair. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sais"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SAIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2067,7 +2181,9 @@ const CONTENT = {
       "pt": "ele sai",
       "es": "SALIR · él/ella",
       "note": "Presente do indicativo: sair. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sai"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SAIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2077,7 +2193,9 @@ const CONTENT = {
       "pt": "nós saímos",
       "es": "SALIR · nosotros",
       "note": "Presente do indicativo: sair. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "saímos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SAIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2087,7 +2205,9 @@ const CONTENT = {
       "pt": "eles saem",
       "es": "SALIR · ellos/ellas",
       "note": "Presente do indicativo: sair. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "saem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SAIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2097,7 +2217,9 @@ const CONTENT = {
       "pt": "eu sou",
       "es": "SER · yo",
       "note": "Presente do indicativo: ser. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sou"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2107,7 +2229,9 @@ const CONTENT = {
       "pt": "tu és",
       "es": "SER · tú",
       "note": "Presente do indicativo: ser. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "és"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2117,7 +2241,9 @@ const CONTENT = {
       "pt": "ele é",
       "es": "SER · él/ella",
       "note": "Presente do indicativo: ser. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "é"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2127,7 +2253,9 @@ const CONTENT = {
       "pt": "nós somos",
       "es": "SER · nosotros",
       "note": "Presente do indicativo: ser. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "somos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2137,7 +2265,9 @@ const CONTENT = {
       "pt": "eles são",
       "es": "SER · ellos/ellas",
       "note": "Presente do indicativo: ser. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "são"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2147,7 +2277,9 @@ const CONTENT = {
       "pt": "eu tenho",
       "es": "TENER · yo",
       "note": "Presente do indicativo: ter. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "tenho"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «TER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2157,7 +2289,9 @@ const CONTENT = {
       "pt": "tu tens",
       "es": "TENER · tú",
       "note": "Presente do indicativo: ter. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "tens"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «TER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2167,7 +2301,9 @@ const CONTENT = {
       "pt": "ele tem",
       "es": "TENER · él/ella",
       "note": "Presente do indicativo: ter. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "tem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «TER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2177,7 +2313,9 @@ const CONTENT = {
       "pt": "nós temos",
       "es": "TENER · nosotros",
       "note": "Presente do indicativo: ter. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "temos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «TER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2187,7 +2325,9 @@ const CONTENT = {
       "pt": "eles têm",
       "es": "TENER · ellos/ellas",
       "note": "Presente do indicativo: ter. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "têm"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «TER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2197,7 +2337,9 @@ const CONTENT = {
       "pt": "eu trago",
       "es": "TRAER · yo",
       "note": "Presente do indicativo: trazer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "trago"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «TRAZER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2207,7 +2349,9 @@ const CONTENT = {
       "pt": "tu trazes",
       "es": "TRAER · tú",
       "note": "Presente do indicativo: trazer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "trazes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «TRAZER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2217,7 +2361,9 @@ const CONTENT = {
       "pt": "ele traz",
       "es": "TRAER · él/ella",
       "note": "Presente do indicativo: trazer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "traz"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «TRAZER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2227,7 +2373,9 @@ const CONTENT = {
       "pt": "nós trazemos",
       "es": "TRAER · nosotros",
       "note": "Presente do indicativo: trazer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "trazemos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «TRAZER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2237,7 +2385,9 @@ const CONTENT = {
       "pt": "eles trazem",
       "es": "TRAER · ellos/ellas",
       "note": "Presente do indicativo: trazer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "trazem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «TRAZER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2247,7 +2397,9 @@ const CONTENT = {
       "pt": "eu valho",
       "es": "VALER · yo",
       "note": "Presente do indicativo: valer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "valho"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VALER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2257,7 +2409,9 @@ const CONTENT = {
       "pt": "tu vales",
       "es": "VALER · tú",
       "note": "Presente do indicativo: valer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vales"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VALER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2267,7 +2421,9 @@ const CONTENT = {
       "pt": "ele vale",
       "es": "VALER · él/ella",
       "note": "Presente do indicativo: valer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vale"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VALER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2277,7 +2433,9 @@ const CONTENT = {
       "pt": "nós valemos",
       "es": "VALER · nosotros",
       "note": "Presente do indicativo: valer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "valemos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VALER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2287,7 +2445,9 @@ const CONTENT = {
       "pt": "eles valem",
       "es": "VALER · ellos/ellas",
       "note": "Presente do indicativo: valer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "valem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VALER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2297,7 +2457,9 @@ const CONTENT = {
       "pt": "eu vejo",
       "es": "VER · yo",
       "note": "Presente do indicativo: ver. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vejo"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2307,7 +2469,9 @@ const CONTENT = {
       "pt": "tu vês",
       "es": "VER · tú",
       "note": "Presente do indicativo: ver. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vês"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2317,7 +2481,9 @@ const CONTENT = {
       "pt": "ele vê",
       "es": "VER · él/ella",
       "note": "Presente do indicativo: ver. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vê"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2327,7 +2493,9 @@ const CONTENT = {
       "pt": "nós vemos",
       "es": "VER · nosotros",
       "note": "Presente do indicativo: ver. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vemos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2337,7 +2505,9 @@ const CONTENT = {
       "pt": "eles veem",
       "es": "VER · ellos/ellas",
       "note": "Presente do indicativo: ver. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "veem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2347,7 +2517,9 @@ const CONTENT = {
       "pt": "eu venho",
       "es": "VENIR · yo",
       "note": "Presente do indicativo: vir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "venho"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2357,7 +2529,9 @@ const CONTENT = {
       "pt": "tu vens",
       "es": "VENIR · tú",
       "note": "Presente do indicativo: vir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vens"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2367,7 +2541,9 @@ const CONTENT = {
       "pt": "ele vem",
       "es": "VENIR · él/ella",
       "note": "Presente do indicativo: vir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2377,7 +2553,9 @@ const CONTENT = {
       "pt": "nós vimos",
       "es": "VENIR · nosotros",
       "note": "Presente do indicativo: vir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vimos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2387,7 +2565,9 @@ const CONTENT = {
       "pt": "eles vêm",
       "es": "VENIR · ellos/ellas",
       "note": "Presente do indicativo: vir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vêm"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2407,7 +2587,9 @@ const CONTENT = {
       "pt": "eu apareço",
       "es": "APARECER · yo",
       "note": "Presente do indicativo: aparecer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "apareço"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «APARECER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2417,7 +2599,9 @@ const CONTENT = {
       "pt": "tu apareces",
       "es": "APARECER · tú",
       "note": "Presente do indicativo: aparecer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "apareces"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «APARECER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2427,7 +2611,9 @@ const CONTENT = {
       "pt": "ele aparece",
       "es": "APARECER · él/ella",
       "note": "Presente do indicativo: aparecer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "aparece"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «APARECER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2437,7 +2623,9 @@ const CONTENT = {
       "pt": "nós aparecemos",
       "es": "APARECER · nosotros",
       "note": "Presente do indicativo: aparecer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "aparecemos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «APARECER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2447,7 +2635,9 @@ const CONTENT = {
       "pt": "eles aparecem",
       "es": "APARECER · ellos/ellas",
       "note": "Presente do indicativo: aparecer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "aparecem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «APARECER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2457,7 +2647,9 @@ const CONTENT = {
       "pt": "eu caibo",
       "es": "CABER · yo",
       "note": "Presente do indicativo: caber. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "caibo"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «CABER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2467,7 +2659,9 @@ const CONTENT = {
       "pt": "tu cabes",
       "es": "CABER · tú",
       "note": "Presente do indicativo: caber. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "cabes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «CABER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2477,7 +2671,9 @@ const CONTENT = {
       "pt": "ele cabe",
       "es": "CABER · él/ella",
       "note": "Presente do indicativo: caber. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "cabe"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «CABER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2487,7 +2683,9 @@ const CONTENT = {
       "pt": "nós cabemos",
       "es": "CABER · nosotros",
       "note": "Presente do indicativo: caber. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "cabemos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «CABER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2497,7 +2695,9 @@ const CONTENT = {
       "pt": "eles cabem",
       "es": "CABER · ellos/ellas",
       "note": "Presente do indicativo: caber. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "cabem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «CABER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2507,7 +2707,9 @@ const CONTENT = {
       "pt": "eu dispo",
       "es": "DESVESTIR · yo",
       "note": "Presente do indicativo: despir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "dispo"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DESPIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2517,7 +2719,9 @@ const CONTENT = {
       "pt": "tu despes",
       "es": "DESVESTIR · tú",
       "note": "Presente do indicativo: despir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "despes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DESPIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2527,7 +2731,9 @@ const CONTENT = {
       "pt": "ele despe",
       "es": "DESVESTIR · él/ella",
       "note": "Presente do indicativo: despir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "despe"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DESPIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2537,7 +2743,9 @@ const CONTENT = {
       "pt": "nós despimos",
       "es": "DESVESTIR · nosotros",
       "note": "Presente do indicativo: despir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "despimos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DESPIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2547,7 +2755,9 @@ const CONTENT = {
       "pt": "eles despem",
       "es": "DESVESTIR · ellos/ellas",
       "note": "Presente do indicativo: despir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "despem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DESPIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2557,7 +2767,9 @@ const CONTENT = {
       "pt": "eu durmo",
       "es": "DORMIR · yo",
       "note": "Presente do indicativo: dormir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "durmo"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DORMIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2567,7 +2779,9 @@ const CONTENT = {
       "pt": "tu dormes",
       "es": "DORMIR · tú",
       "note": "Presente do indicativo: dormir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "dormes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DORMIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2577,7 +2791,9 @@ const CONTENT = {
       "pt": "ele dorme",
       "es": "DORMIR · él/ella",
       "note": "Presente do indicativo: dormir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "dorme"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DORMIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2587,7 +2803,9 @@ const CONTENT = {
       "pt": "nós dormimos",
       "es": "DORMIR · nosotros",
       "note": "Presente do indicativo: dormir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "dormimos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DORMIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2597,7 +2815,9 @@ const CONTENT = {
       "pt": "eles dormem",
       "es": "DORMIR · ellos/ellas",
       "note": "Presente do indicativo: dormir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "dormem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «DORMIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2607,7 +2827,9 @@ const CONTENT = {
       "pt": "eu fujo",
       "es": "HUIR · yo",
       "note": "Presente do indicativo: fugir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "fujo"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «FUGIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2617,7 +2839,9 @@ const CONTENT = {
       "pt": "tu foges",
       "es": "HUIR · tú",
       "note": "Presente do indicativo: fugir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "foges"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «FUGIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2627,7 +2851,9 @@ const CONTENT = {
       "pt": "ele foge",
       "es": "HUIR · él/ella",
       "note": "Presente do indicativo: fugir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "foge"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «FUGIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2637,7 +2863,9 @@ const CONTENT = {
       "pt": "nós fugimos",
       "es": "HUIR · nosotros",
       "note": "Presente do indicativo: fugir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "fugimos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «FUGIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2647,7 +2875,9 @@ const CONTENT = {
       "pt": "eles fogem",
       "es": "HUIR · ellos/ellas",
       "note": "Presente do indicativo: fugir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "fogem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «FUGIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2657,7 +2887,9 @@ const CONTENT = {
       "pt": "eu meço",
       "es": "MEDIR · yo",
       "note": "Presente do indicativo: medir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "meço"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «MEDIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2667,7 +2899,9 @@ const CONTENT = {
       "pt": "tu medes",
       "es": "MEDIR · tú",
       "note": "Presente do indicativo: medir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "medes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «MEDIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2677,7 +2911,9 @@ const CONTENT = {
       "pt": "ele mede",
       "es": "MEDIR · él/ella",
       "note": "Presente do indicativo: medir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "mede"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «MEDIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2687,7 +2923,9 @@ const CONTENT = {
       "pt": "nós medimos",
       "es": "MEDIR · nosotros",
       "note": "Presente do indicativo: medir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "medimos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «MEDIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2697,7 +2935,9 @@ const CONTENT = {
       "pt": "eles medem",
       "es": "MEDIR · ellos/ellas",
       "note": "Presente do indicativo: medir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "medem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «MEDIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2707,7 +2947,9 @@ const CONTENT = {
       "pt": "eu ouço",
       "es": "OÍR · yo",
       "note": "Presente do indicativo: ouvir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "ouço"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «OUVIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2717,7 +2959,9 @@ const CONTENT = {
       "pt": "tu ouves",
       "es": "OÍR · tú",
       "note": "Presente do indicativo: ouvir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "ouves"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «OUVIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2727,7 +2971,9 @@ const CONTENT = {
       "pt": "ele ouve",
       "es": "OÍR · él/ella",
       "note": "Presente do indicativo: ouvir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "ouve"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «OUVIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2737,7 +2983,9 @@ const CONTENT = {
       "pt": "nós ouvimos",
       "es": "OÍR · nosotros",
       "note": "Presente do indicativo: ouvir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "ouvimos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «OUVIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2747,7 +2995,9 @@ const CONTENT = {
       "pt": "eles ouvem",
       "es": "OÍR · ellos/ellas",
       "note": "Presente do indicativo: ouvir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "ouvem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «OUVIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2757,7 +3007,9 @@ const CONTENT = {
       "pt": "eu passeio",
       "es": "PASEAR · yo",
       "note": "Presente do indicativo: passear. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "passeio"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PASSEAR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2767,7 +3019,9 @@ const CONTENT = {
       "pt": "tu passeias",
       "es": "PASEAR · tú",
       "note": "Presente do indicativo: passear. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "passeias"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PASSEAR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2777,7 +3031,9 @@ const CONTENT = {
       "pt": "ele passeia",
       "es": "PASEAR · él/ella",
       "note": "Presente do indicativo: passear. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "passeia"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PASSEAR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2787,7 +3043,9 @@ const CONTENT = {
       "pt": "nós passeamos",
       "es": "PASEAR · nosotros",
       "note": "Presente do indicativo: passear. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "passeamos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PASSEAR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2797,7 +3055,9 @@ const CONTENT = {
       "pt": "eles passeiam",
       "es": "PASEAR · ellos/ellas",
       "note": "Presente do indicativo: passear. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "passeiam"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PASSEAR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2807,7 +3067,9 @@ const CONTENT = {
       "pt": "eu pareço",
       "es": "PARECER · yo",
       "note": "Presente do indicativo: parecer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "pareço"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PARECER» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2817,7 +3079,9 @@ const CONTENT = {
       "pt": "tu pareces",
       "es": "PARECER · tú",
       "note": "Presente do indicativo: parecer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "pareces"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PARECER» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2827,7 +3091,9 @@ const CONTENT = {
       "pt": "ele parece",
       "es": "PARECER · él/ella",
       "note": "Presente do indicativo: parecer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "parece"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PARECER» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2837,7 +3103,9 @@ const CONTENT = {
       "pt": "nós parecemos",
       "es": "PARECER · nosotros",
       "note": "Presente do indicativo: parecer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "parecemos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PARECER» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2847,7 +3115,9 @@ const CONTENT = {
       "pt": "eles parecem",
       "es": "PARECER · ellos/ellas",
       "note": "Presente do indicativo: parecer. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "parecem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PARECER» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2857,7 +3127,9 @@ const CONTENT = {
       "pt": "eu peço",
       "es": "PEDIR · yo",
       "note": "Presente do indicativo: pedir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "peço"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PEDIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2867,7 +3139,9 @@ const CONTENT = {
       "pt": "tu pedes",
       "es": "PEDIR · tú",
       "note": "Presente do indicativo: pedir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "pedes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PEDIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2877,7 +3151,9 @@ const CONTENT = {
       "pt": "ele pede",
       "es": "PEDIR · él/ella",
       "note": "Presente do indicativo: pedir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "pede"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PEDIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2887,7 +3163,9 @@ const CONTENT = {
       "pt": "nós pedimos",
       "es": "PEDIR · nosotros",
       "note": "Presente do indicativo: pedir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "pedimos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PEDIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2897,7 +3175,9 @@ const CONTENT = {
       "pt": "eles pedem",
       "es": "PEDIR · ellos/ellas",
       "note": "Presente do indicativo: pedir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "pedem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PEDIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2907,7 +3187,9 @@ const CONTENT = {
       "pt": "eu prefiro",
       "es": "PREFERIR · yo",
       "note": "Presente do indicativo: preferir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "prefiro"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PREFERIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2917,7 +3199,9 @@ const CONTENT = {
       "pt": "tu preferes",
       "es": "PREFERIR · tú",
       "note": "Presente do indicativo: preferir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "preferes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PREFERIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2927,7 +3211,9 @@ const CONTENT = {
       "pt": "ele prefere",
       "es": "PREFERIR · él/ella",
       "note": "Presente do indicativo: preferir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "prefere"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PREFERIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2937,7 +3223,9 @@ const CONTENT = {
       "pt": "nós preferimos",
       "es": "PREFERIR · nosotros",
       "note": "Presente do indicativo: preferir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "preferimos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PREFERIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2947,7 +3235,9 @@ const CONTENT = {
       "pt": "eles preferem",
       "es": "PREFERIR · ellos/ellas",
       "note": "Presente do indicativo: preferir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "preferem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «PREFERIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -2957,7 +3247,9 @@ const CONTENT = {
       "pt": "eu sigo",
       "es": "SEGUIR · yo",
       "note": "Presente do indicativo: seguir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sigo"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SEGUIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -2967,7 +3259,9 @@ const CONTENT = {
       "pt": "tu segues",
       "es": "SEGUIR · tú",
       "note": "Presente do indicativo: seguir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "segues"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SEGUIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -2977,7 +3271,9 @@ const CONTENT = {
       "pt": "ele segue",
       "es": "SEGUIR · él/ella",
       "note": "Presente do indicativo: seguir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "segue"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SEGUIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -2987,7 +3283,9 @@ const CONTENT = {
       "pt": "nós seguimos",
       "es": "SEGUIR · nosotros",
       "note": "Presente do indicativo: seguir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "seguimos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SEGUIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -2997,7 +3295,9 @@ const CONTENT = {
       "pt": "eles seguem",
       "es": "SEGUIR · ellos/ellas",
       "note": "Presente do indicativo: seguir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "seguem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SEGUIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -3007,7 +3307,9 @@ const CONTENT = {
       "pt": "eu sinto",
       "es": "SENTIR · yo",
       "note": "Presente do indicativo: sentir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sinto"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SENTIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -3017,7 +3319,9 @@ const CONTENT = {
       "pt": "tu sentes",
       "es": "SENTIR · tú",
       "note": "Presente do indicativo: sentir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sentes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SENTIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -3027,7 +3331,9 @@ const CONTENT = {
       "pt": "ele sente",
       "es": "SENTIR · él/ella",
       "note": "Presente do indicativo: sentir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sente"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SENTIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -3037,7 +3343,9 @@ const CONTENT = {
       "pt": "nós sentimos",
       "es": "SENTIR · nosotros",
       "note": "Presente do indicativo: sentir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sentimos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SENTIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -3047,7 +3355,9 @@ const CONTENT = {
       "pt": "eles sentem",
       "es": "SENTIR · ellos/ellas",
       "note": "Presente do indicativo: sentir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "sentem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «SENTIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
@@ -3057,7 +3367,9 @@ const CONTENT = {
       "pt": "eu visto",
       "es": "VESTIR · yo",
       "note": "Presente do indicativo: vestir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "visto"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VESTIR» en presente para «eu». Escribe el pronombre y la forma."
     },
@@ -3067,7 +3379,9 @@ const CONTENT = {
       "pt": "tu vestes",
       "es": "VESTIR · tú",
       "note": "Presente do indicativo: vestir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vestes"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VESTIR» en presente para «tu». Escribe el pronombre y la forma."
     },
@@ -3077,7 +3391,9 @@ const CONTENT = {
       "pt": "ele veste",
       "es": "VESTIR · él/ella",
       "note": "Presente do indicativo: vestir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "veste"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VESTIR» en presente para «ele/ela». Escribe el pronombre y la forma."
     },
@@ -3087,7 +3403,9 @@ const CONTENT = {
       "pt": "nós vestimos",
       "es": "VESTIR · nosotros",
       "note": "Presente do indicativo: vestir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vestimos"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VESTIR» en presente para «nós». Escribe el pronombre y la forma."
     },
@@ -3097,7 +3415,9 @@ const CONTENT = {
       "pt": "eles vestem",
       "es": "VESTIR · ellos/ellas",
       "note": "Presente do indicativo: vestir. En «você» se emplea la forma de «ele/ela».",
-      "alternates": [],
+      "alternates": [
+        "vestem"
+      ],
       "kind": "conjugation",
       "prompt": "Conjuga «VESTIR» en presente para «eles/elas». Escribe el pronombre y la forma."
     },
