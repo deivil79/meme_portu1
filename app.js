@@ -57,7 +57,7 @@
     st.stats[ident(v)]=s;save();dashboard();
   }
   function clockHtml(time){
-    if(!/^\\d{2}:\\d{2}$/.test(time||""))return "";
+    if(!/^\d{2}:\d{2}$/.test(time||""))return "";
     const [hour,minute]=time.split(":").map(Number);
     const hm=(hour%12+minute/60)*30,mm=minute*6;
     const marks=Array.from({length:12},(_,i)=>{
