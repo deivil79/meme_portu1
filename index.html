@@ -22,7 +22,7 @@
         <button id="theme" class="tool-button" title="Cambiar colores" aria-label="Cambiar entre tema claro y oscuro">☾</button>
       </div>
     </header>
-    <div class="source-banner" id="source-banner" role="note">🧪 <strong>Versión de demostración:</strong> todavía no contiene los documentos de «Temas_portugues». Las actividades actuales son ejemplos de portugués inicial.</div>
+    <div class="source-banner" id="source-banner" role="note">📚 <strong>Temario de portugués A1:</strong> actividades basadas en los nueve PDF de clase, con ejemplos adaptados.</div>
     <nav class="navigation" aria-label="Navegación principal">
       <button data-nav="inicio" class="nav active"><span>⌂</span> Inicio</button>
       <button data-nav="temas" class="nav"><span>▤</span> Temas</button>
@@ -45,7 +45,7 @@
         </div>
       </section>
       <section id="page-temas" class="page">
-        <div class="page-head"><span class="eyebrow">CONOCER Y ENTENDER</span><h1>Mis temas de portugués</h1><p>Elige lo que quieras trabajar. Los temas actuales son provisionales y se sustituirán por los del curso.</p></div>
+        <div class="page-head"><span class="eyebrow">CONOCER Y ENTENDER</span><h1>Mis temas de portugués</h1><p>Elige la unidad que quieras trabajar. Los temas proceden de los materiales de clase.</p></div>
         <div id="topic-cards" class="topic-grid"></div>
         <article class="card topic-detail" id="topic-detail" hidden></article>
       </section>
@@ -71,7 +71,7 @@
       <section id="page-materiales" class="page">
         <div class="page-head"><span class="eyebrow">CONTENIDO Y AJUSTES</span><h1>Mis materiales de estudio</h1><p>La aplicación puede incorporar el temario real sin cambiar su diseño ni perder las funcionalidades.</p></div>
         <div class="split">
-          <article class="card"><h2>📂 ¿De dónde salen los ejercicios?</h2><p id="provenance"></p><p>El contenido que aparece en esta versión es de demostración, no es una transcripción de los apuntes de la carpeta de Drive.</p><h3>Importar tarjetas propias</h3><p>Si tienes una lista preparada, puedes cargar un archivo <b>.csv</b> con columnas <code>tema;portugues;espanol;nota</code> o un archivo <b>.json</b> con temas y tarjetas.</p><label class="filelabel">Seleccionar archivo CSV o JSON<input id="import-file" type="file" accept=".csv,.txt,.json,text/csv,application/json"></label><p class="tiny">Los datos importados se guardan solo en este navegador. No se envían a ningún servidor.</p><button class="btn btn-secondary" id="restore-demo">Restaurar demostración</button></article>
+          <article class="card"><h2>📂 ¿De dónde salen los ejercicios?</h2><p id="provenance"></p><p>Las actividades son una adaptación didáctica de los nueve PDF compartidos: se conservan las reglas y los contenidos de estudio, con explicaciones y ejemplos propios. Los documentos originales permanecen en Google Drive.</p><h3>Importar tarjetas propias</h3><p>Si tienes una lista preparada, puedes cargar un archivo <b>.csv</b> con columnas <code>tema;portugues;espanol;nota</code> o un archivo <b>.json</b> con temas y tarjetas.</p><label class="filelabel">Seleccionar archivo CSV o JSON<input id="import-file" type="file" accept=".csv,.txt,.json,text/csv,application/json"></label><p class="tiny">Los datos importados se guardan solo en este navegador. No se envían a ningún servidor.</p><button class="btn btn-secondary" id="restore-demo">Volver al temario del curso</button></article>
           <article class="card"><h2>⚙️ Mis preferencias</h2><label class="input-label">Pronunciación <select id="accent" class="select"><option value="pt-PT">Portugués europeo (Portugal)</option><option value="pt-BR">Portugués brasileño (Brasil)</option></select></label><p class="tiny">La voz depende de las voces instaladas en el navegador o dispositivo.</p><div class="rule"></div><h3>Progreso</h3><p>Las respuestas y los favoritos se guardan en este dispositivo. No se sincronizan entre teléfonos ni navegadores.</p><button class="btn btn-secondary" id="export-data">⬇ Exportar mi progreso</button><button class="btn btn-danger" id="reset-progress">Borrar progreso en este dispositivo</button></article>
         </div>
       </section>
