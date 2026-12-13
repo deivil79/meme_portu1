@@ -1,0 +1,19 @@
+{
+  "name": "Português a tu ritmo — Memé",
+  "short_name": "Português Memé",
+  "description": "Un lugar tranquilo para repasar portugués con tarjetas, escritura, audio y autoevaluaciones.",
+  "lang": "es",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "theme_color": "#135c5a",
+  "background_color": "#f4f6f2",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    }
+  ]
+}
