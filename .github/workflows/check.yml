@@ -1,0 +1,19 @@
+name: Verificar web de portugués
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener código
+        uses: actions/checkout@v4
+      - name: Verificar sintaxis
+        run: |
+          node --check app.js
+          node --check content.js
+          node --check sw.js
+          node --check tests/check.mjs
+      - name: Verificar tarjetas ilustrativas
+        run: node tests/check.mjs
