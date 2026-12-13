@@ -34,7 +34,7 @@
   let page="inicio",deck="all",cards=[],cardIndex=0,turned=false,roundGrades=0,cardRetries={};
   let exercises=[],exerciseIndex=0,attempted=false,goodCount=0,badCount=0,hintUsed=false;
   let examSize=10,lastExam=null,activeTopic=null,toastTimer;
-  const key=()=>custom?"user-"+hash(JSON.stringify(custom.cards)):"demo";
+  const key=()=>custom?"user-"+hash(JSON.stringify(custom.cards)):"course-a1-v1";
   const ident=v=>key()+"/"+v.id;
   const progress=v=>st.stats[ident(v)]||{good:0,bad:0,streak:0,due:0};
   const favorite=v=>st.favorites.includes(ident(v));
@@ -55,6 +55,16 @@
     s.due=good?Date.now()+[0,24,72,168,336][Math.min(4,s.streak)]*3600000:Date.now();
     s.last=Date.now();
     st.stats[ident(v)]=s;save();dashboard();
+  }
+  function clockHtml(time){
+    if(!/^\\d{2}:\\d{2}$/.test(time||""))return "";
+    const [hour,minute]=time.split(":").map(Number);
+    const hm=(hour%12+minute/60)*30,mm=minute*6;
+    const marks=Array.from({length:12},(_,i)=>{
+      const a=i*Math.PI/6, x=60+45*Math.sin(a),y=60-45*Math.cos(a);
+      return `<text x="${x.toFixed(1)}" y="${(y+3.4).toFixed(1)}" font-size="8" text-anchor="middle" fill="currentColor">${i||12}</text>`;
+    }).join("");
+    return `<svg class="study-clock" role="img" aria-label="Reloj analógico: ${html(time)}" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="60" r="55" fill="var(--surface)" stroke="var(--accent)" stroke-width="5"/>${marks}<g stroke="var(--green)" stroke-linecap="round"><line x1="60" y1="60" x2="60" y2="34" stroke-width="5" transform="rotate(${hm} 60 60)"/><line x1="60" y1="60" x2="60" y2="19" stroke-width="2.7" transform="rotate(${mm} 60 60)"/></g><circle cx="60" cy="60" r="3" fill="var(--green)"/></svg>`;
   }
   function speak(v){
     if(!("speechSynthesis" in window)){notify("El navegador no ofrece pronunciación por voz.");return;}
@@ -106,7 +116,9 @@
     const t=topics().find(x=>x.id===id);if(!t)return;
     activeTopic=id;const a=inTopic(id),root=$("#topic-detail");root.hidden=false;
     root.innerHTML=`<div class="topic-detail-top"><div><span class="eyebrow">${html(t.subtitle||"TEMA")}</span><h2>${html(t.icon||"📘")} ${html(t.title)}</h2></div><button class="icon-btn" id="close-topic" aria-label="Cerrar tema">✕</button></div>
-    <p>Lee las expresiones, escucha la pronunciación y practica este tema cuando estés preparada.</p>
+    <p>Lee las explicaciones, escucha las formas en portugués y practica este tema cuando estés preparada.</p>
+    ${t.source?`<p class="tiny">Documento del curso: ${html(t.source)}</p>`:""}
+    ${Array.isArray(t.guide)&&t.guide.length?`<div class="lesson-guide"><h3>Lo esencial de este tema</h3><ul>${t.guide.map(x=>`<li>${html(x)}</li>`).join("")}</ul></div>`:""}
     <div class="lesson-list">${a.map(v=>`<div class="lesson-item"><div><div class="lesson-pt">${html(v.pt)}</div><div class="lesson-es">${html(v.es)}</div>${v.note?`<small>💡 ${html(v.note)}</small>`:""}</div><button class="icon-btn" data-voice="${html(v.id)}" title="Escuchar portugués" aria-label="Escuchar ${html(v.pt)}">🔊</button></div>`).join("")}</div>
     <button class="btn btn-primary" data-study-topic="${html(id)}">Repasar este tema con tarjetas →</button>`;
     if(scroll)root.scrollIntoView({behavior:"smooth",block:"start"});
@@ -135,7 +147,8 @@
       $("#cards-actions").innerHTML='<button class="btn btn-primary" id="restart-cards">Otra ronda ↻</button>';$("#cards-bar").style.width="100%";return;
     }
     const v=cards[cardIndex];
-    space.innerHTML=`<div id="flip-card" class="flip ${turned?"revealed":""}" tabindex="0" role="button" aria-label="Voltear tarjeta"><span class="label">${turned?"TRADUCCIÓN · ESPAÑOL":"PORTUGUÊS · "+html(titleOf(v.topic))}</span><span class="phrase">${html(v.pt)}</span>${turned?`<span class="trans">${html(v.es)}</span><span class="note">${html(v.note)}</span>`:`<span class="note">Pulsa para descubrir la respuesta ↻</span>`}</div>`;
+    const challenge=!!v.prompt;
+    space.innerHTML=`<div id="flip-card" class="flip ${turned?"revealed":""}" tabindex="0" role="button" aria-label="Voltear tarjeta"><span class="label">${turned?"RESPUESTA":"TARJETA · "+html(titleOf(v.topic))}</span>${!turned&&v.time?clockHtml(v.time):""}<span class="phrase">${html(turned?v.pt:(challenge?v.prompt:v.pt))}</span>${turned?`<span class="trans">${html(v.es)}</span><span class="note">${html(v.note)}</span>`:`<span class="note">Piensa antes de descubrir la respuesta ↻</span>`}</div>`;
     const buttons=turned?`<button class="btn btn-again" data-grade="again">↻ Necesito repasarla</button><button class="btn btn-good" data-grade="yes">✓ La recordaba</button>`:`<button class="btn btn-primary" id="reveal">Mostrar traducción</button>`;
     $("#cards-actions").innerHTML=buttons+`<button class="icon-btn ${favorite(v)?"saved":""}" data-fave="${html(v.id)}" title="Favorito">${favorite(v)?"★":"☆"}</button><button class="icon-btn" data-voice="${html(v.id)}" title="Escuchar en portugués">🔊</button>`;
   }
@@ -167,7 +180,7 @@
       space.innerHTML=`<div class="empty">🌟<strong>¡Estupenda sesión!</strong>Acertadas: ${goodCount}. Para repasar: ${badCount}.<br><button class="btn btn-primary" id="restart-practice">Hacer otra ronda →</button></div>`;return;
     }
     const v=exercises[exerciseIndex];
-    space.innerHTML=`<div class="question">¿CÓMO SE DICE EN PORTUGUÉS?</div><h2 class="prompt">${html(v.es)}</h2><p class="tiny">Tema: ${html(titleOf(v.topic))}</p>
+    space.innerHTML=`<div class="question">RESPONDE EN PORTUGUÉS</div>${v.time?clockHtml(v.time):""}<h2 class="prompt">${html(v.prompt||v.es)}</h2><p class="tiny">Tema: ${html(titleOf(v.topic))}</p>
       <form id="answer-form"><label class="input-label" for="answer">Tu respuesta</label><input id="answer" class="answer-input" type="text" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Escribe aquí tu respuesta…" ${attempted?"disabled":""} required><div class="button-row" id="answer-buttons"><button type="submit" class="btn btn-primary">Comprobar respuesta →</button><button type="button" class="btn btn-secondary" id="hint" ${hintUsed?"disabled":""}>Ver una pista</button></div></form><div id="hint-place"></div><div id="feedback-place" aria-live="polite"></div>`;
     $("#answer").focus({preventScroll:true});
   }
@@ -223,7 +236,7 @@
       if(!v)return null;
       const chosen=q.options[x.answers[i]];
       const good=chosen===v.pt;record(v,good);
-      return {id:v.id,es:v.es,correct:v.pt,chosen,good};
+      return {id:v.id,es:v.prompt||v.es,correct:v.pt,chosen,good};
     }).filter(Boolean);
     const good=rows.filter(q=>q.good).length,pct=rows.length?Math.round(good/rows.length*100):0;
     lastExam={rows,good,pct,total:rows.length};
@@ -240,7 +253,7 @@
     }else{
       const q=x.items[x.index],v=all().find(z=>z.id===q.id),selected=x.answers[x.index],done=selected!==undefined;
       if(!v){st.exam=null;save();renderExam();return;}
-      space.innerHTML=`<div class="row"><span class="tiny">Pregunta ${x.index+1} de ${x.items.length}</span><span class="tiny">Sin límite de tiempo</span></div><div class="progressbar"><span style="width:${100*x.index/x.items.length}%"></span></div><div class="question">¿CÓMO SE DICE EN PORTUGUÉS?</div><h2 class="prompt">${html(v.es)}</h2><p class="tiny">${html(titleOf(v.topic))}</p><div class="choices">${q.options.map((o,i)=>`<button data-choice="${i}" class="choice ${done?(o===v.pt?"yes":i===selected?"no":""):""} ${i===selected?"pick":""}" ${done?"disabled":""}>${"ABCD"[i]}. ${html(o)}</button>`).join("")}</div>
+      space.innerHTML=`<div class="row"><span class="tiny">Pregunta ${x.index+1} de ${x.items.length}</span><span class="tiny">Sin límite de tiempo</span></div><div class="progressbar"><span style="width:${100*x.index/x.items.length}%"></span></div><div class="question">ELIGE LA RESPUESTA EN PORTUGUÉS</div>${v.time?clockHtml(v.time):""}<h2 class="prompt">${html(v.prompt||v.es)}</h2><p class="tiny">${html(titleOf(v.topic))}</p><div class="choices">${q.options.map((o,i)=>`<button data-choice="${i}" class="choice ${done?(o===v.pt?"yes":i===selected?"no":""):""} ${i===selected?"pick":""}" ${done?"disabled":""}>${"ABCD"[i]}. ${html(o)}</button>`).join("")}</div>
         ${done?`<div class="feedback ${q.options[selected]===v.pt?"good":"bad"}"><strong>${q.options[selected]===v.pt?"¡Muy bien!":"La respuesta correcta es:"}</strong><p>${html(v.pt)}</p></div><div class="button-row"><button id="next-exam" class="btn btn-primary">${x.index+1===x.items.length?"Terminar y ver nota":"Siguiente pregunta →"}</button><button class="icon-btn" data-voice="${html(v.id)}">🔊</button></div>`:"<p class='tiny'>Selecciona una respuesta para comprobarla.</p>"}`;
     }
     const history=st.exams.filter(e=>e.source===key()).slice(0,5);
@@ -269,8 +282,8 @@
   }
   function renderMaterials(){
     const customActive=!!custom;
-    $("#provenance").innerHTML=customActive?`<b>Contenido importado en este dispositivo:</b> ${html(custom.title||"Mis materiales")}. ${custom.cards.length} tarjetas en ${custom.topics.length} temas.`:`<b>Contenido de demostración:</b> ${all().length} ejemplos originales en ${topics().length} temas iniciales. La carpeta «Temas_portugues» aún no se ha podido consultar.`;
-    $("#source-banner").innerHTML=customActive?"📁 <strong>Material importado localmente.</strong> Este contenido proviene del archivo que tú has seleccionado, no de una sincronización con Google Drive.":"🧪 <strong>Versión de demostración:</strong> todavía no contiene los documentos de «Temas_portugues». Las actividades actuales son ejemplos de portugués inicial.";
+    $("#provenance").innerHTML=customActive?`<b>Contenido importado en este dispositivo:</b> ${html(custom.title||"Mis materiales")}. ${custom.cards.length} tarjetas en ${custom.topics.length} temas.`:`<b>Temario del curso:</b> ${all().length} tarjetas y ejercicios originales en ${topics().length} unidades, elaborados a partir de ${CONTENT.sources.length} documentos PDF compartidos en «Temas_portugues».`;
+    $("#source-banner").innerHTML=customActive?"📁 <strong>Material importado localmente.</strong> Contenido que has seleccionado en este navegador.":"📚 <strong>Temario de portugués A1:</strong> actividades basadas en los nueve PDF del curso, con explicaciones y ejemplos adaptados para estudiar.";
     $("#accent").value=st.accent;
   }
   function parseCSV(raw){
@@ -347,8 +360,8 @@
     if(t.id==="new-exam"){lastExam=null;renderExam();return;}
     if(t.id==="close-topic"){activeTopic=null;$("#topic-detail").hidden=true;return;}
     if(t.id==="restore-demo"){
-      if(!custom){notify("Ya estás usando la demostración.");return;}
-      if(!confirm("¿Volver a los ejemplos originales de demostración? El material importado se eliminará de este navegador."))return;
+      if(!custom){notify("Ya estás usando el temario del curso.");return;}
+      if(!confirm("¿Volver al temario A1 del curso? El material importado se eliminará de este navegador."))return;
       custom=null;localStorage.removeItem(SOURCE_STORE);st.exam=null;lastExam=null;cards=[];exercises=[];activeTopic=null;populateSelectors();dashboard();renderMaterials();nav("inicio");return;
     }
     if(t.id==="reset-progress"){reset();return;}
