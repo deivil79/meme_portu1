@@ -50,7 +50,7 @@ const CONTENT = {
     ["n11","numeros","onze","once","11",[]],
     ["n12","numeros","doze","doce","12",[]],
     ["n13","numeros","treze","trece","13",[]],
-    ["n14","numeros","catorze","catorce","14","Portugués de Portugal; en Brasil suele emplearse «quatorze».",["quatorze"]],
+    ["n14","numeros","catorze","catorce","14 (Portugal). En Brasil suele emplearse «quatorze».",["quatorze"]],
     ["n15","numeros","quinze","quince","15",[]],
     ["n16","numeros","dezasseis","dieciséis","16 (Portugal). En Brasil se dice «dezesseis».",["dezesseis"]],
     ["n17","numeros","dezassete","diecisiete","17 (Portugal). En Brasil se dice «dezessete».",["dezessete"]],
