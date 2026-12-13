@@ -31,7 +31,7 @@
   st.stats=st.stats&&typeof st.stats==="object"?st.stats:{};
   st.favorites=Array.isArray(st.favorites)?st.favorites:[];
   st.exams=Array.isArray(st.exams)?st.exams:[];
-  let page="inicio",deck="all",cards=[],cardIndex=0,turned=false,roundGrades=0;
+  let page="inicio",deck="all",cards=[],cardIndex=0,turned=false,roundGrades=0,cardRetries={};
   let exercises=[],exerciseIndex=0,attempted=false,goodCount=0,badCount=0,hintUsed=false;
   let examSize=10,lastExam=null,activeTopic=null,toastTimer;
   const key=()=>custom?"user-"+hash(JSON.stringify(custom.cards)):"demo";
@@ -86,7 +86,7 @@
     $("#home-stats").innerHTML=[
       ["📚",topics().length,"Temas disponibles"],
       ["👀",known,"Tarjetas practicadas"],
-      ["🌿",solid,"Ya dominadas"],
+      ["🌿",solid,"Con 3 aciertos"],
       ["🔁",need,"Para reforzar"]
     ].map(([icon,n,t])=>`<div class="stat"><span class="stat-icon">${icon}</span><span><strong>${n}</strong><small>${t}</small></span></div>`).join("");
     $("#topic-progress").innerHTML=topics().map(t=>{
@@ -118,7 +118,7 @@
   }
   function startCards(random=true){
     cards=filteredCards();if(random)cards=mix(cards);
-    cardIndex=0;turned=false;roundGrades=0;renderCards();
+    cardIndex=0;turned=false;roundGrades=0;cardRetries={};renderCards();
   }
   function renderCards(){
     $$(".switch button").forEach(b=>b.classList.toggle("selected",b.dataset.deck===deck));
@@ -143,7 +143,7 @@
   function grade(yes){
     if(!turned)return;
     const v=cards[cardIndex];record(v,yes);roundGrades++;
-    if(!yes&&!cards.slice(cardIndex+1).some(x=>x.id===v.id))cards.push(v);
+    if(!yes&&!cards.slice(cardIndex+1).some(x=>x.id===v.id)&&(cardRetries[v.id]||0)<1){cards.push(v);cardRetries[v.id]=(cardRetries[v.id]||0)+1;}
     cardIndex++;turned=false;renderCards();
     notify(yes?"¡Muy bien! 🌿":"Volverá a aparecer; así se aprende. 💛");
   }
