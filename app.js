@@ -48,10 +48,11 @@
   const inTopic=(id="all")=>id==="all"?all():all().filter(v=>v.topic===id);
   function save(){store(STORE,st);}
   function notify(s){const t=$("#toast");t.textContent=s;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),2800);}
-  function record(v,good) {
+  function record(v,good,assisted=false) {
     const s={...progress(v)};
     s.good=(s.good||0)+(good?1:0);s.bad=(s.bad||0)+(good?0:1);
-    s.streak=good?Math.min(50,s.streak+1):0;
+    // Una pista permite aprender; no es un fallo y tampoco se considera dominio autónomo.
+    s.streak=good?(assisted?s.streak:Math.min(50,s.streak+1)):0;
     s.due=good?Date.now()+[0,24,72,168,336][Math.min(4,s.streak)]*3600000:Date.now();
     s.last=Date.now();
     st.stats[ident(v)]=s;save();dashboard();
@@ -194,7 +195,7 @@
     const v=exercises[exerciseIndex],answer=$("#answer").value,good=answerMatches(answer,v);
     attempted=true;
     // Una respuesta acertada con pista se puede celebrar, pero no aumenta la racha de dominio.
-    record(v,good&&!hintUsed);
+    record(v,good,hintUsed);
     good?goodCount++:badCount++;
     if(!good && exercises.length<35 && !exercises.slice(exerciseIndex+1).some(x=>x.id===v.id))exercises.push(v);
     $("#answer").disabled=true;
