@@ -33,7 +33,7 @@
   st.exams=Array.isArray(st.exams)?st.exams:[];
   let page="inicio",deck="all",cards=[],cardIndex=0,turned=false,roundGrades=0,cardRetries={};
   let exercises=[],exerciseIndex=0,attempted=false,goodCount=0,badCount=0,hintUsed=false;
-  let examSize=10,lastExam=null,activeTopic=null,toastTimer;
+  let examSize=10,examTopic="all",lastExam=null,activeTopic=null,toastTimer;
   const key=()=>custom?"user-"+hash(JSON.stringify(custom.cards)):"course-a1-v1";
   const ident=v=>key()+"/"+v.id;
   const progress=v=>st.stats[ident(v)]||{good:0,bad:0,streak:0,due:0};
@@ -215,7 +215,8 @@
     return mix(choices);
   }
   function beginExam(){
-    const a=mix(all()).slice(0,Math.min(examSize,all().length));
+    const available=inTopic(examTopic);
+    const a=mix(available).slice(0,Math.min(examSize,available.length));
     if(!a.length){notify("No hay tarjetas para el examen.");return;}
     st.exam={source:key(),index:0,items:a.map(v=>({id:v.id,options:choicesFor(v)})),answers:{}};
     lastExam=null;save();renderExam();
@@ -249,7 +250,7 @@
       const r=lastExam;
       space.innerHTML=`<div class="result"><p>HAS TERMINADO TU EVALUACIÓN</p><strong>${(r.pct/10).toFixed(1)} / 10</strong><p>${r.good} respuestas correctas de ${r.total}. ${r.pct>=80?"¡Excelente! 🌷":"El repaso te ayudará a seguir avanzando."}</p></div><div class="button-row"><button class="btn btn-primary" id="new-exam">Nueva evaluación ↻</button></div><h3>Corrección detallada</h3>${r.rows.map((v,i)=>`<div class="review"><b>${v.good?"✅":"🟡"} ${i+1}. ${html(v.es)}</b><small>Tu respuesta: ${html(v.chosen||"Sin responder")}</small><small>Correcta: ${html(v.correct)}</small></div>`).join("")}`;
     }else if(!x){
-      space.innerHTML=`<div class="setup"><div class="big">🌺</div><h2>¿Probamos lo que recuerdas?</h2><p>Puedes hacer una evaluación corta o más larga. Responde con calma. Al terminar podrás revisar cada respuesta.</p><div class="size-buttons"><button data-size="5" class="${examSize===5?"chosen":""}">5</button><button data-size="10" class="${examSize===10?"chosen":""}">10</button><button data-size="20" class="${examSize===20?"chosen":""}">20</button></div><button class="btn btn-primary" id="begin-exam">Empezar evaluación →</button><p class="tiny" style="margin-top:16px">Sin límite de tiempo · Se seleccionan hasta ${Math.min(examSize,all().length)} tarjetas.</p></div>`;
+      space.innerHTML=`<div class="setup"><div class="big">🌺</div><h2>¿Probamos lo que recuerdas?</h2><p>Puedes hacer una evaluación corta o más larga. Responde con calma. Al terminar podrás revisar cada respuesta.</p><div class="size-buttons"><button data-size="5" class="${examSize===5?"chosen":""}">5</button><button data-size="10" class="${examSize===10?"chosen":""}">10</button><button data-size="20" class="${examSize===20?"chosen":""}">20</button></div><label class="input-label" style="max-width:330px;margin:0 auto 15px;text-align:left">Elige un tema<select class="select" id="exam-topic"><option value="all" ${examTopic==="all"?"selected":""}>Todos los temas</option>${topics().map(t=>`<option value="${html(t.id)}" ${examTopic===t.id?"selected":""}>${html(t.title)}</option>`).join("")}</select></label><button class="btn btn-primary" id="begin-exam">Empezar evaluación →</button><p class="tiny" style="margin-top:16px">Sin límite de tiempo · Se seleccionan hasta ${Math.min(examSize,inTopic(examTopic).length)} tarjetas.</p></div>`;
     }else{
       const q=x.items[x.index],v=all().find(z=>z.id===q.id),selected=x.answers[x.index],done=selected!==undefined;
       if(!v){st.exam=null;save();renderExam();return;}
@@ -379,6 +380,7 @@
   $("#library-topic").addEventListener("change",renderLibrary);
   $("#search").addEventListener("input",renderLibrary);
   $("#faves-only").addEventListener("change",renderLibrary);
+  document.addEventListener("change",e=>{if(e.target.id==="exam-topic"){examTopic=e.target.value;renderExam();}});
   $("#accent").addEventListener("change",e=>{st.accent=e.target.value;save();notify("Pronunciación seleccionada.");});
   $("#import-file").addEventListener("change",async e=>{
     try{await importFile(e.target.files[0]);}catch(err){notify("No se pudo importar: "+err.message);}finally{e.target.value="";}
@@ -392,7 +394,11 @@
   }
   function init(){
     if(st.exam && st.exam.source!==key())st.exam=null;
-    populateSelectors();applySettings();renderMaterials();dashboard();
+    populateSelectors();
+    $("#cards-topic").value=topics()[0]?.id||"all";
+    $("#practice-topic").value=topics()[0]?.id||"all";
+    examTopic=topics()[0]?.id||"all";
+    applySettings();renderMaterials();dashboard();
     nav(location.hash.slice(1)||"inicio");
     if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
   }
