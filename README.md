@@ -1,81 +1,88 @@
 # Português a tu ritmo · Memé
 
-Web/PWA de repaso en portugués, con interfaz en español y diseñada para una persona adulta: **letra ampliable, navegación clara, pronunciación y evaluación sin reloj**.
+Aplicación de estudio para portugués europeo A1, adaptada a los materiales compartidos en la carpeta de Google Drive `Temas_portugues`. Pensada para estudiar a cualquier edad con **letra ampliable, navegación sencilla, audio y pruebas sin límite de tiempo**.
 
-## ⚠️ Estado del proyecto: versión de demostración
+## Acceder a la web
 
-**No ha sido posible acceder desde el conector de Google Drive a la carpeta compartida `Temas_portugues`.** No hay materiales del curso real en este repositorio. Los ejemplos de `content.js` son **originales y generales**, solo para probar la web. Hay que sustituirlos por una transcripción y adaptación pedagógica de los materiales reales una vez que su contenido esté disponible y autorizado. No se debe dar por terminada la adaptación al temario hasta revisarlos.
-
-## Ver la aplicación
-
-URL prevista con GitHub Pages:
+Página prevista de GitHub Pages:
 https://deivil79.github.io/meme_portu1/
 
-### Activar Pages
+### Activar GitHub Pages
 
-- GitHub → **Settings** → **Pages**.
-- **Build and deployment** → **Deploy from a branch**.
-- Rama: **main**. Carpeta: **/(root)**.
-- Pulsar **Save** y abrir la URL anterior cuando GitHub termine de desplegar.
+En GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → main → /(root) → Save**.
 
-No hay servidor ni compilación.
+No requiere compilación, servidor propio ni instalar paquetes.
 
-## Qué funciona
+## Fuente y alcance del contenido
 
-- Vista inicial con progreso por temas.
-- Tarjetas y repaso de errores con planificación gradual.
-- Práctica escrita con pistas y corrección de respuestas; aciertos con pista no incrementan el dominio.
-- Autoevaluaciones de 5, 10 o 20 preguntas sin cuenta atrás, corrección detallada e historial.
-- Biblioteca de consulta, búsqueda, favoritos y síntesis de voz del navegador, con portugués europeo por defecto y opción pt-BR.
-- Letras de tres tamaños y modo claro/oscuro.
-- Almacenamiento local: no se sincroniza entre dispositivos.
-- PWA instalable y uso sin conexión tras la primera carga.
-- Importación local de CSV o JSON y exportación de las estadísticas.
+**Revisión del 13 de diciembre de 2026.** La carpeta de Google Drive estaba accesible y contenía nueve PDF. Se ha leído su texto y se han inspeccionado las páginas escaneadas mediante renderizado visual.
 
-## Importar tarjetas manualmente
+La aplicación contiene **576 tarjetas y ejercicios originales repartidos en 12 unidades**, cubriendo los temas de los nueve documentos:
 
-En la sección **Materiales** se puede seleccionar un archivo **CSV con separador punto y coma**:
+| Unidad | Número de tarjetas | Fuente principal |
+|---|---:|---|
+| Primeiros passos | 37 | PRIMEIROS PASSOS EM PORTUGUE-S.pdf |
+| Artigos definidos e indefinidos | 30 | artigos- ge-nero- nu-mero A1.pdf |
+| Masculino e feminino | 22 | artigos- ge-nero- nu-mero A1.pdf |
+| Singular e plural | 21 | artigos- ge-nero- nu-mero A1.pdf |
+| Contrações | 32 | CONTRAC-O-ES DE PREPOSIC-O-ES COM ARTIGOS DEFINIDOS A1.pdf |
+| Verbos irregulares · presente | 91 | PRESENTE VERBOS IRREGULARES.pdf |
+| Verbos com irregularidades | 70 | PRESENTE VERBOS IRREGULARES.pdf |
+| As horas | 25 | AS HORAS.pdf |
+| Países, gentilícios e capitais | 96 | PAI-SES (COM E SEM ARTIGOS).pdf |
+| Falsos amigos e alimentação | 32 | falsos amigos A1.pdf |
+| Dia das Bruxas e Pão-por-Deus | 49 | Vocabula-rio DIA DAS BRUXAS-PA-O POR DEUS A1.pdf |
+| A reciclagem | 71 | A RECICLAGEM.pdf |
 
-```csv
-tema;portugues;espanol;nota
-Apresentações;Como se chama?;¿Cómo se llama?;Tratamiento formal
-Apresentações;Muito prazer.;Mucho gusto.;Saludo al conocer a alguien
-```
+**Total: 576**.
 
-O un archivo JSON en este formato:
+Las explicaciones, la selección didáctica y las preguntas son una *adaptación*, no una transcripción exhaustiva de las hojas. Por ejemplo, se recrean frases y horarios, no se distribuyen las imágenes originales ni las páginas escaneadas. Se incorporaron todas las 33 entradas del cuadro de verbos, con las formas indicadas en la hoja (161 tarjetas: 18 verbos con cinco personas, `haver` impersonal y otros 14 verbos con cinco personas). En países y vocabulario, se ofrecen ejemplos para estudiar los datos y contrastarlos con la hoja fuente.
 
-```json
-{
-  "title": "Temario de portugués",
-  "topics": [
-    {"id": "tema_1", "title": "Tema 1", "subtitle": "Presentaciones", "icon": "📘"}
-  ],
-  "cards": [
-    {
-      "id": "t1_001",
-      "topic": "tema_1",
-      "pt": "Bom dia!",
-      "es": "¡Buenos días!",
-      "note": "Saludo por la mañana",
-      "alternates": []
-    }
-  ]
-}
-```
+Los PDFs originales permanecen en la carpeta privada de Google Drive: **no se incorporan al repositorio público**.
 
-**Privacidad:** el CSV/JSON que se seleccione se procesa en el navegador; no se envía a GitHub, ChatGPT ni a ningún servidor. Si los materiales son privados o tienen derechos de autor, no publicarlos completos en el repositorio público.
+## Funcionalidades
 
-## Para completar el proyecto
+- 12 unidades de estudio, cada una con guía de conceptos y su material fuente identificado.
+- Tarjetas volteables para recuperar activamente el contenido y repetir las que cuestan.
+- Práctica escrita con pistas, corrección y repaso.
+- Exámenes tipo test de 5, 10 o 20 preguntas, por unidad o mezcladas, sin cronómetro.
+- Relojes analógicos generados en el navegador para practicar horas.
+- 33 verbos irregulares y con cambios, con cinco personas salvo `haver`.
+- Consulta de vocabulario, búsqueda y favoritos.
+- Voz del dispositivo en portugués de Portugal por defecto; opción portugués de Brasil.
+- Letra normal, grande o muy grande; modo claro u oscuro.
+- Estadísticas y resultados guardados en el almacenamiento local, no en la nube.
+- PWA instalable y uso sin conexión tras la primera carga (si el navegador lo permite).
+- Importación manual de tarjetas en JSON o CSV desde el navegador.
 
-1. Obtener acceso de lectura a la carpeta real `Temas_portugues` en la cuenta conectada de Google Drive; puede facilitarse la URL compartida exacta.
-2. Inventariar todos los archivos y temas, identificar el nivel, la variedad de portugués y el tipo de actividades del curso.
-3. Sustituir ejemplos por contenido fiel a los apuntes, crear explicaciones y prácticas verificadas para cada tema y comprobar cobertura con el temario real.
-4. Mantener el mismo motor y controles accesibles.
+### Cómo se mide el progreso
+
+Se considera *indicador de dominio* una serie de tres aciertos consecutivos. No es una certificación ni una predicción de la nota escolar. Una respuesta con pista no incrementa la racha. El repaso reaparece después de intervalos orientativos.
+
+### Sobre las respuestas escritas
+
+Se admiten mayúsculas/minúsculas y diferencias de puntuación final. Los acentos se comprueban para favorecer una ortografía correcta. En las conjugaciones se acepta la forma verbal sola o acompañada de pronombre, y en algunos términos se admiten variantes explicitadas.
+
+### Privacidad
+
+La web está publicada como proyecto estático; el progreso y los archivos importados se guardan **solo en el navegador**. No se envían a ningún servidor ni se sincronizan entre dispositivos. No se incluye documentación privada de la carpeta de Drive.
 
 ## Archivos
 
-- `index.html`: estructura y navegación.
-- `style.css`: diseño accesible y adaptable.
-- `content.js`: **solo demostración** (no está basado en la carpeta).
-- `app.js`: motor de repaso y evaluación.
-- `sw.js`, `manifest.webmanifest`, `icon.svg`: soporte PWA.
+- `content.js` — temas, guías, 576 tarjetas y referencias de fuente.
+- `app.js` — motor de estudio, tarjetas, corrección, evaluaciones, reloj y preferencias.
+- `index.html`, `style.css` — interfaz adaptable.
+- `sw.js`, `manifest.webmanifest`, `icon.svg` — soporte offline e instalación.
+- `tests/check.mjs`, `.github/workflows/check.yml` — comprobaciones automáticas.
+
+## Importación local opcional
+
+En **Materiales** puedes seleccionar un CSV separado por `; ` con encabezado:
+
+```csv
+tema;portugues;espanol;nota
+Saudações;Bom dia!;¡Buenos días!;Por la mañana
+Saudações;Boa tarde!;¡Buenas tardes!;Por la tarde
+```
+
+También se admite JSON con propiedades `topics` y `cards`. Los materiales importados se guardan en este navegador y se pueden sustituir por el temario predeterminado. No se publican automáticamente.
