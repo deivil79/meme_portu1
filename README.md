@@ -15,9 +15,9 @@ No requiere compilación, servidor propio ni instalar paquetes.
 
 ## Fuente y alcance del contenido
 
-**Revisión del 13 de diciembre de 2026.** La carpeta de Google Drive estaba accesible y contenía nueve PDF. Se ha leído su texto y se han inspeccionado las páginas escaneadas mediante renderizado visual.
+**Ampliación del 26 de diciembre de 2026.** A los nueve PDF compartidos en la carpeta `Temas_portugues` se suman dos PDF adjuntados en la conversación: `O NATAL EM PORTUGAL.pdf` (5 páginas) y `DEFINIC-O-ES VOCABULA-RIO NATAL A1.pdf` (1 página, 50 definiciones). Se revisaron sus páginas y texto antes de adaptar los ejercicios.
 
-La aplicación contiene **576 tarjetas y ejercicios originales repartidos en 12 unidades**, cubriendo los temas de los nueve documentos:
+La aplicación contiene **684 tarjetas y ejercicios repartidos en 15 unidades**, cubriendo los once documentos:
 
 | Unidad | Número de tarjetas | Fuente principal |
 |---|---:|---|
@@ -33,16 +33,20 @@ La aplicación contiene **576 tarjetas y ejercicios originales repartidos en 12 
 | Falsos amigos e alimentação | 32 | falsos amigos A1.pdf |
 | Dia das Bruxas e Pão-por-Deus | 49 | Vocabula-rio DIA DAS BRUXAS-PA-O POR DEUS A1.pdf |
 | A reciclagem | 71 | A RECICLAGEM.pdf |
+| O Natal em Portugal · Datas | 28 | O NATAL EM PORTUGAL.pdf |
+| O Natal · Tradições e doces | 30 | O NATAL EM PORTUGAL.pdf |
+| Vocabulário de Natal · 50 definições | 50 | DEFINIC-O-ES VOCABULA-RIO NATAL A1.pdf |
 
-**Total: 576**.
+**Total: 684**.
 
-Las explicaciones, la selección didáctica y las preguntas son una *adaptación*, no una transcripción exhaustiva de las hojas. Por ejemplo, se recrean frases y horarios, no se distribuyen las imágenes originales ni las páginas escaneadas. Se incorporaron todas las 33 entradas del cuadro de verbos, con las formas indicadas en la hoja (161 tarjetas: 18 verbos con cinco personas, `haver` impersonal y otros 14 verbos con cinco personas). En países y vocabulario, se ofrecen ejemplos para estudiar los datos y contrastarlos con la hoja fuente.
+Las explicaciones, la selección didáctica y las preguntas son una *adaptación*, no una transcripción exhaustiva de las hojas. El nuevo módulo de vocabulario conserva sus 50 lemas y las definiciones en portugués para permitir ejercicios de comprensión A1. Por ejemplo, se recrean frases y horarios, no se distribuyen las imágenes originales ni las páginas escaneadas. Se incorporaron todas las 33 entradas del cuadro de verbos, con las formas indicadas en la hoja (161 tarjetas: 18 verbos con cinco personas, `haver` impersonal y otros 14 verbos con cinco personas). En países y vocabulario, se ofrecen ejemplos para estudiar los datos y contrastarlos con la hoja fuente.
 
-Los PDFs originales permanecen en la carpeta privada de Google Drive: **no se incorporan al repositorio público**.
+Los PDFs originales de Drive y los dos nuevos PDF adjuntos **no se incorporan como archivos al repositorio público**; solo se publica la adaptación textual para la aplicación.
 
 ## Funcionalidades
 
-- 12 unidades de estudio, cada una con guía de conceptos y su material fuente identificado.
+- 15 unidades de estudio, cada una con guía de conceptos y su material fuente identificado.
+- 108 actividades nuevas de Navidad: 28 de calendario, 30 de gastronomía y tradiciones, y las 50 definiciones A1. Las preguntas de definiciones se leen en portugués.
 - Tarjetas volteables para recuperar activamente el contenido y repetir las que cuestan.
 - Práctica escrita con pistas, corrección y repaso.
 - Exámenes tipo test de 5, 10 o 20 preguntas, por unidad o mezcladas, sin cronómetro.
@@ -69,7 +73,7 @@ La web está publicada como proyecto estático; el progreso y los archivos impor
 
 ## Archivos
 
-- `content.js` — temas, guías, 576 tarjetas y referencias de fuente.
+- `content.js` — temas, guías, 684 tarjetas y referencias de fuente.
 - `app.js` — motor de estudio, tarjetas, corrección, evaluaciones, reloj y preferencias.
 - `index.html`, `style.css` — interfaz adaptable.
 - `sw.js`, `manifest.webmanifest`, `icon.svg` — soporte offline e instalación.
