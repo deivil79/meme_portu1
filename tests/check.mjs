@@ -35,7 +35,7 @@ assert.equal(d.cards.filter(v=>v.kind==="conjugation").length,161);
 assert.equal(d.cards.filter(v=>v.kind==="clock").length,25);
 assert.equal(d.cards.filter(v=>v.topic==="paises").length,96);
 const html=readFileSync("index.html","utf8");
-assert.match(html,/Temario de portugués A1/);
+assert.match(html,/Portugués A1/);
 assert.ok(!html.includes("Versión de demostración"));
 const christmas=d.cards.filter(v=>v.id.startsWith("nat-"));
 assert.equal(christmas.length,108,"Deben existir 108 preguntas nuevas");
