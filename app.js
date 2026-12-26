@@ -285,7 +285,7 @@
   function renderMaterials(){
     const customActive=!!custom;
     $("#provenance").innerHTML=customActive?`<b>Contenido importado en este dispositivo:</b> ${html(custom.title||"Mis materiales")}. ${custom.cards.length} tarjetas en ${custom.topics.length} temas.`:`<b>Temario del curso:</b> ${all().length} tarjetas y ejercicios en ${topics().length} unidades, basados en ${CONTENT.sources.length} PDF (nueve de Drive y dos documentos nuevos de Navidad).`;
-    $("#source-banner").innerHTML=customActive?"📁 <strong>Material importado localmente.</strong> Contenido que has seleccionado en este navegador.":"📚 <strong>Portugués A1:</strong> ${CONTENT.sources.length} materiales · ${topics().length} unidades · ${all().length} actividades. Incluye Navidad y tradiciones de Portugal.";
+    $("#source-banner").innerHTML=customActive?"📁 <strong>Material importado localmente.</strong> Contenido que has seleccionado en este navegador.":`📚 <strong>Portugués A1:</strong> ${CONTENT.sources.length} materiales · ${topics().length} unidades · ${all().length} actividades. Incluye Navidad y tradiciones de Portugal.`;
     $("#accent").value=st.accent;
   }
   function parseCSV(raw){
