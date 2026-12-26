@@ -1,6 +1,5 @@
-// Actividades originales adaptadas al temario de 9 PDF compartidos en Google Drive.
-// NO contiene imágenes ni pasajes extensos copiados de los PDF.
-// Datos lingüísticos de portugués europeo A1. Las respuestas pueden admitir variantes.
+// Actividades didácticas adaptadas a los 9 PDF compartidos en Drive y los 2 PDF de Navidad.
+// Conserva identificadores anteriores para no perder el progreso del alumnado.
 const CONTENT = {
   "status": "course",
   "title": "Português a tu ritmo · Temário A1 de clase",
@@ -14,7 +13,9 @@ const CONTENT = {
     "PAI-SES (COM E SEM ARTIGOS).pdf",
     "falsos amigos A1.pdf",
     "Vocabula-rio DIA DAS BRUXAS-PA-O POR DEUS A1.pdf",
-    "A RECICLAGEM.pdf"
+    "A RECICLAGEM.pdf",
+    "O NATAL EM PORTUGAL.pdf",
+    "DEFINIC-O-ES VOCABULA-RIO NATAL A1.pdf"
   ],
   "topics": [
     {
@@ -173,6 +174,50 @@ const CONTENT = {
         "En el vocabulario de la hoja: papelão azul, embalão amarillo, vidrão verde, pilhão rojo.",
         "Los verbos más útiles son reciclar, separar, reduzir, reutilizar, poupar y proteger.",
         "Practica también frases completas para describir acciones ecológicas."
+      ]
+    },
+    {
+      "id": "natal_calendario",
+      "title": "O Natal em Portugal · Datas",
+      "subtitle": "De dezembro ao Dia de Reis: oito fechas clave",
+      "icon": "📅",
+      "source": "O NATAL EM PORTUGAL.pdf",
+      "guide": [
+        "El texto del curso comienza con el 1 de diciembre y termina con el Dia de Reis, el 6 de enero.",
+        "El 1 de diciembre se celebra la Restauração da Independência, que no es en sí una fiesta de Navidad.",
+        "El 8 de diciembre es el Dia da Imaculada Conceição; en algunas familias se monta ese día el árbol.",
+        "El 24 de diciembre se celebra la Consoada; el 25 es Dia de Natal.",
+        "El 26 de diciembre no es festivo nacional en Portugal, aunque existen tradiciones locales.",
+        "La Passagem de Ano se celebra el 31 de diciembre; el Dia de Reis es el 6 de enero."
+      ]
+    },
+    {
+      "id": "natal_tradicoes",
+      "title": "O Natal · Tradições e doces",
+      "subtitle": "Consoada, bacalhau, bolo-rei, Janeiras y más",
+      "icon": "🎄",
+      "source": "O NATAL EM PORTUGAL.pdf",
+      "guide": [
+        "En muchas familias, la Consoada es la cena especial del 24 de diciembre.",
+        "El texto menciona bacalhau com todos y, según la región o la familia, otros platos como polvo o peru.",
+        "Los dulces tradicionales citados incluyen bolo-rei, rabanadas, sonhos, filhós, aletria y azevias.",
+        "La Missa do Galo es una ceremonia religiosa de la noche del 24 al 25 de diciembre.",
+        "En la Passagem de Ano, una costumbre conocida es comer doze passas y pedir doze desejos.",
+        "Las Janeiras son canciones que grupos cantan de puerta en puerta al principio de enero."
+      ]
+    },
+    {
+      "id": "natal_definicoes",
+      "title": "Vocabulário de Natal · 50 definições",
+      "subtitle": "Reconocer cada palabra a partir de su definición en portugués A1",
+      "icon": "🎁",
+      "source": "DEFINIC-O-ES VOCABULA-RIO NATAL A1.pdf",
+      "guide": [
+        "Esta unidad sigue las 50 entradas numeradas del documento «Definições Vocabulário Natal».",
+        "En las tarjetas y ejercicios se muestra una definición en portugués; intenta identificar la palabra sin mirar.",
+        "Los términos incluyen decoración, invierno, familia, regalos, fiestas y gastronomía.",
+        "Si confundes «grinalda» y «coroa de Natal», observa las pistas que ofrece la definición del documento.",
+        "Después de responder, escucha la palabra para reforzar pronunciación y acentuación."
       ]
     }
   ],
@@ -5871,6 +5916,1128 @@ const CONTENT = {
       "es": "reducir el consumo de plástico",
       "note": "Expresión.",
       "alternates": []
+    },
+    {
+      "id": "nat-001",
+      "topic": "natal_calendario",
+      "pt": "1 de dezembro",
+      "es": "1 de diciembre",
+      "note": "En Portugal es festivo por la Restauración de la Independencia, no por la Navidad.",
+      "prompt": "¿En qué fecha empieza el recorrido festivo del texto? (En portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-002",
+      "topic": "natal_calendario",
+      "pt": "Restauração da Independência",
+      "es": "Restauración de la Independencia",
+      "note": "Según el material, la restauración se produjo en 1640.",
+      "prompt": "¿Qué se conmemora en Portugal el 1 de diciembre?",
+      "alternates": []
+    },
+    {
+      "id": "nat-003",
+      "topic": "natal_calendario",
+      "pt": "1640",
+      "es": "1640",
+      "note": "El 1 de diciembre recuerda ese acontecimiento histórico.",
+      "prompt": "¿En qué año tuvo lugar la Restauração da Independência?",
+      "alternates": []
+    },
+    {
+      "id": "nat-004",
+      "topic": "natal_calendario",
+      "pt": "Dia da Imaculada Conceição",
+      "es": "Día de la Inmaculada Concepción",
+      "note": "Es festivo nacional y se dedica a la Virgen María.",
+      "prompt": "¿Qué festividad se celebra el 8 de diciembre en Portugal?",
+      "alternates": []
+    },
+    {
+      "id": "nat-005",
+      "topic": "natal_calendario",
+      "pt": "8 de dezembro",
+      "es": "8 de diciembre",
+      "note": "En algunas familias era habitual montar el árbol de Navidad ese día.",
+      "prompt": "¿En qué fecha se celebra el Dia da Imaculada Conceição?",
+      "alternates": []
+    },
+    {
+      "id": "nat-006",
+      "topic": "natal_calendario",
+      "pt": "árvore de Natal",
+      "es": "árbol de Navidad",
+      "note": "Actualmente muchas familias empiezan a decorar antes, según el texto.",
+      "prompt": "¿Qué decoración se monta tradicionalmente en algunas casas el 8 de diciembre?",
+      "alternates": []
+    },
+    {
+      "id": "nat-007",
+      "topic": "natal_calendario",
+      "pt": "presépio",
+      "es": "belén / nacimiento",
+      "note": "Incluye a menudo María, José, el Niño Jesús, pastores, Reyes Magos y animales.",
+      "prompt": "¿Cómo se llama la representación del nacimiento de Jesús que se coloca en algunas casas?",
+      "alternates": []
+    },
+    {
+      "id": "nat-008",
+      "topic": "natal_calendario",
+      "pt": "véspera de Natal",
+      "es": "Nochebuena / víspera de Navidad",
+      "note": "Es la fecha previa al Dia de Natal.",
+      "prompt": "¿Cómo se denomina en portugués el 24 de diciembre?",
+      "alternates": []
+    },
+    {
+      "id": "nat-009",
+      "topic": "natal_calendario",
+      "pt": "24 de dezembro",
+      "es": "24 de diciembre",
+      "note": "Es la cena especial de Nochebuena.",
+      "prompt": "¿En qué fecha se celebra la Consoada? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-010",
+      "topic": "natal_calendario",
+      "pt": "Consoada",
+      "es": "cena especial de Nochebuena",
+      "note": "El texto menciona platos regionales y muchos dulces.",
+      "prompt": "¿Cómo se llama la cena especial de la noche del 24 de diciembre en Portugal?",
+      "alternates": []
+    },
+    {
+      "id": "nat-011",
+      "topic": "natal_calendario",
+      "pt": "25 de dezembro",
+      "es": "25 de diciembre",
+      "note": "Es un festivo nacional que muchas familias pasan juntas.",
+      "prompt": "¿En qué fecha se celebra el Dia de Natal? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-012",
+      "topic": "natal_calendario",
+      "pt": "Dia de Natal",
+      "es": "Día de Navidad",
+      "note": "En muchas familias se abren los presentes durante la mañana.",
+      "prompt": "¿Qué festividad se celebra el 25 de diciembre? (Nombre en portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-013",
+      "topic": "natal_calendario",
+      "pt": "26 de dezembro",
+      "es": "26 de diciembre",
+      "note": "Hay tradiciones locales como el Dia de Santo Estêvão en algunas regiones.",
+      "prompt": "¿Qué día sigue al Dia de Natal y no es festivo nacional en Portugal? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-014",
+      "topic": "natal_calendario",
+      "pt": "não",
+      "es": "no",
+      "note": "El material indica expresamente que no es festivo nacional.",
+      "prompt": "¿Es el 26 de diciembre un festivo nacional en Portugal? Responde en portugués: sí/no.",
+      "alternates": []
+    },
+    {
+      "id": "nat-015",
+      "topic": "natal_calendario",
+      "pt": "Dia de Santo Estêvão",
+      "es": "Día de San Esteban",
+      "note": "El texto menciona tradiciones locales, especialmente en el norte.",
+      "prompt": "¿Qué santo se recuerda en algunas zonas portuguesas el 26 de diciembre?",
+      "alternates": []
+    },
+    {
+      "id": "nat-016",
+      "topic": "natal_calendario",
+      "pt": "31 de dezembro",
+      "es": "31 de diciembre",
+      "note": "Es el último día del año.",
+      "prompt": "¿En qué fecha se celebra la Passagem de Ano? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-017",
+      "topic": "natal_calendario",
+      "pt": "Passagem de Ano",
+      "es": "Nochevieja / paso al Año Nuevo",
+      "note": "Se celebra con familiares, amigos, fuegos artificiales y música.",
+      "prompt": "¿Cómo se llama en portugués la noche del 31 de diciembre?",
+      "alternates": []
+    },
+    {
+      "id": "nat-018",
+      "topic": "natal_calendario",
+      "pt": "doze passas",
+      "es": "doce pasas",
+      "note": "Cada pasa representa un mes del año.",
+      "prompt": "¿Qué se come tradicionalmente a medianoche en la Passagem de Ano?",
+      "alternates": []
+    },
+    {
+      "id": "nat-019",
+      "topic": "natal_calendario",
+      "pt": "um mês do ano",
+      "es": "un mes del año",
+      "note": "La costumbre se describe en el texto de Navidad.",
+      "prompt": "¿Qué representa cada una de las doce pasas de la tradición portuguesa?",
+      "alternates": []
+    },
+    {
+      "id": "nat-020",
+      "topic": "natal_calendario",
+      "pt": "doze desejos",
+      "es": "doce deseos",
+      "note": "Uno por cada mes del nuevo año.",
+      "prompt": "¿Cuántos deseos suelen pedirse con las pasas en la Passagem de Ano? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-021",
+      "topic": "natal_calendario",
+      "pt": "1 de janeiro",
+      "es": "1 de enero",
+      "note": "Es un festivo nacional.",
+      "prompt": "¿En qué fecha se celebra el Ano Novo? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-022",
+      "topic": "natal_calendario",
+      "pt": "resoluções de Ano Novo",
+      "es": "propósitos de Año Nuevo",
+      "note": "El texto propone hacer ejercicio, aprender idiomas o viajar, entre otros.",
+      "prompt": "¿Cómo se llaman los objetivos que muchas personas se proponen para el nuevo año?",
+      "alternates": []
+    },
+    {
+      "id": "nat-023",
+      "topic": "natal_calendario",
+      "pt": "6 de janeiro",
+      "es": "6 de enero",
+      "note": "Es el final del período navideño descrito en el texto.",
+      "prompt": "¿En qué fecha se celebra el Dia de Reis? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-024",
+      "topic": "natal_calendario",
+      "pt": "Dia de Reis",
+      "es": "Día de Reyes",
+      "note": "Recuerda la visita de los tres Reyes Magos al Niño Jesús.",
+      "prompt": "¿Cómo se llama en portugués la festividad del 6 de enero?",
+      "alternates": []
+    },
+    {
+      "id": "nat-025",
+      "topic": "natal_calendario",
+      "pt": "Belchior, Gaspar e Baltasar",
+      "es": "Melchor, Gaspar y Baltasar",
+      "note": "Observa la grafía portuguesa de Belchior.",
+      "prompt": "¿Cómo se llaman los tres Reyes Magos según el texto portugués?",
+      "alternates": []
+    },
+    {
+      "id": "nat-026",
+      "topic": "natal_calendario",
+      "pt": "ouro, incenso e mirra",
+      "es": "oro, incienso y mirra",
+      "note": "Son los regalos nombrados en el documento.",
+      "prompt": "¿Qué tres regalos llevaron los Reyes Magos según la lectura?",
+      "alternates": []
+    },
+    {
+      "id": "nat-027",
+      "topic": "natal_calendario",
+      "pt": "Janeiras",
+      "es": "canciones tradicionales de Año Nuevo",
+      "note": "Sus letras desean salud, felicidad y un buen año.",
+      "prompt": "¿Cómo se llaman las canciones que se cantan de puerta en puerta en los primeros días de enero?",
+      "alternates": []
+    },
+    {
+      "id": "nat-028",
+      "topic": "natal_calendario",
+      "pt": "saúde, felicidade e um bom ano",
+      "es": "salud, felicidad y un buen año",
+      "note": "Los grupos pueden recibir comida, dulces o bebidas.",
+      "prompt": "¿Qué suelen desear las Janeiras a las familias?",
+      "alternates": []
+    },
+    {
+      "id": "nat-029",
+      "topic": "natal_tradicoes",
+      "pt": "bacalhau com todos",
+      "es": "bacalao cocido con guarnición",
+      "note": "Según el PDF, se prepara con bacalao cocido, patatas, coles, zanahorias y huevos.",
+      "prompt": "¿Cuál es uno de los platos tradicionales de la Consoada portuguesa?",
+      "alternates": []
+    },
+    {
+      "id": "nat-030",
+      "topic": "natal_tradicoes",
+      "pt": "bacalhau cozido",
+      "es": "bacalao cocido",
+      "note": "Es la cocción indicada en el texto.",
+      "prompt": "¿Cómo se prepara el bacalhau en la descripción del bacalhau com todos?",
+      "alternates": []
+    },
+    {
+      "id": "nat-031",
+      "topic": "natal_tradicoes",
+      "pt": "batatas",
+      "es": "patatas",
+      "note": "Se citan entre los acompañamientos del bacalao.",
+      "prompt": "¿Cómo se dice «patatas» en el plato de la Consoada?",
+      "alternates": []
+    },
+    {
+      "id": "nat-032",
+      "topic": "natal_tradicoes",
+      "pt": "couves",
+      "es": "coles",
+      "note": "Verdura citada en el texto.",
+      "prompt": "¿Cómo se llaman en portugués las coles que acompañan al bacalhau com todos?",
+      "alternates": []
+    },
+    {
+      "id": "nat-033",
+      "topic": "natal_tradicoes",
+      "pt": "cenouras",
+      "es": "zanahorias",
+      "note": "Verdura citada en la lectura.",
+      "prompt": "¿Cómo se llaman las zanahorias del bacalhau com todos?",
+      "alternates": []
+    },
+    {
+      "id": "nat-034",
+      "topic": "natal_tradicoes",
+      "pt": "ovos",
+      "es": "huevos",
+      "note": "Otro ingrediente de ese plato.",
+      "prompt": "¿Cómo se llaman en portugués los huevos del bacalhau com todos?",
+      "alternates": []
+    },
+    {
+      "id": "nat-035",
+      "topic": "natal_tradicoes",
+      "pt": "polvo",
+      "es": "pulpo",
+      "note": "Se presenta como alternativa regional al bacalao.",
+      "prompt": "¿Qué marisco o cefalópodo se come en algunas familias en la Consoada? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-036",
+      "topic": "natal_tradicoes",
+      "pt": "peru",
+      "es": "pavo",
+      "note": "No es el único plato; depende de la familia y región.",
+      "prompt": "¿Qué ave se menciona como otra comida navideña posible? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-037",
+      "topic": "natal_tradicoes",
+      "pt": "bolo-rei",
+      "es": "roscón / pastel navideño portugués",
+      "note": "El texto lo relaciona también con el Dia de Reis.",
+      "prompt": "¿Qué dulce redondo tiene frutas cristalizadas y frutos secos?",
+      "alternates": []
+    },
+    {
+      "id": "nat-038",
+      "topic": "natal_tradicoes",
+      "pt": "rabanadas",
+      "es": "torrijas",
+      "note": "Dulce navideño, similar a las torrijas.",
+      "prompt": "¿Qué dulce portugués se prepara con rebanadas de pan, leche, huevos, azúcar y canela?",
+      "alternates": []
+    },
+    {
+      "id": "nat-039",
+      "topic": "natal_tradicoes",
+      "pt": "sonhos",
+      "es": "buñuelos fritos suaves",
+      "note": "El documento los describe entre los postres de la Consoada.",
+      "prompt": "¿Qué dulces fritos, blandos y espolvoreados con azúcar aparecen en la lectura?",
+      "alternates": []
+    },
+    {
+      "id": "nat-040",
+      "topic": "natal_tradicoes",
+      "pt": "filhós",
+      "es": "dulces tradicionales fritos",
+      "note": "La receta varía según la región.",
+      "prompt": "¿Cómo se llaman los dulces fritos tradicionales que presentan diferentes formas y recetas?",
+      "alternates": []
+    },
+    {
+      "id": "nat-041",
+      "topic": "natal_tradicoes",
+      "pt": "aletria",
+      "es": "postre de fideos finos con leche",
+      "note": "Es uno de los dulces navideños citados.",
+      "prompt": "¿Qué postre se elabora con pasta fina, leche, azúcar y canela?",
+      "alternates": []
+    },
+    {
+      "id": "nat-042",
+      "topic": "natal_tradicoes",
+      "pt": "azevias",
+      "es": "empanadillas dulces fritas",
+      "note": "Según el PDF, pueden rellenarse con grão o batata-doce.",
+      "prompt": "¿Qué dulces fritos pueden llevar relleno de garbanzos o boniato?",
+      "alternates": []
+    },
+    {
+      "id": "nat-043",
+      "topic": "natal_tradicoes",
+      "pt": "Missa do Galo",
+      "es": "Misa del Gallo",
+      "note": "Conmemora el nacimiento de Jesús.",
+      "prompt": "¿Cómo se llama la celebración religiosa de la noche del 24 al 25 de diciembre?",
+      "alternates": []
+    },
+    {
+      "id": "nat-044",
+      "topic": "natal_tradicoes",
+      "pt": "Pai Natal",
+      "es": "Papá Noel",
+      "note": "Aparece descrito en el contexto de la mañana del día 25.",
+      "prompt": "¿Cómo se llama en Portugal el personaje que trae regalos a los niños?",
+      "alternates": []
+    },
+    {
+      "id": "nat-045",
+      "topic": "natal_tradicoes",
+      "pt": "Reis Magos",
+      "es": "Reyes Magos",
+      "note": "También están presentes pastores y animales.",
+      "prompt": "¿Qué personajes se representan en el presépio junto con María, José y el Niño Jesús?",
+      "alternates": []
+    },
+    {
+      "id": "nat-046",
+      "topic": "natal_tradicoes",
+      "pt": "frutas cristalizadas",
+      "es": "frutas confitadas",
+      "note": "El bolo-rei también lleva frutos secos.",
+      "prompt": "¿Qué tipo de fruta decora el bolo-rei? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-047",
+      "topic": "natal_tradicoes",
+      "pt": "frutos secos",
+      "es": "frutos secos",
+      "note": "Se citan en la descripción del dulce.",
+      "prompt": "¿Qué ingredientes acompañan a las frutas cristalizadas del bolo-rei?",
+      "alternates": []
+    },
+    {
+      "id": "nat-048",
+      "topic": "natal_tradicoes",
+      "pt": "fava",
+      "es": "haba",
+      "note": "Quien la encontraba debía comprar el bolo el año siguiente.",
+      "prompt": "¿Qué legumbre se escondía tradicionalmente dentro de algunas recetas de bolo-rei?",
+      "alternates": []
+    },
+    {
+      "id": "nat-049",
+      "topic": "natal_tradicoes",
+      "pt": "madeiro de Natal",
+      "es": "hoguera navideña",
+      "note": "Se prepara en Nochebuena o después de la Missa do Galo.",
+      "prompt": "¿Cómo se llama la gran hoguera navideña tradicional de algunas regiones del interior portugués?",
+      "alternates": []
+    },
+    {
+      "id": "nat-050",
+      "topic": "natal_tradicoes",
+      "pt": "fogo de artifício",
+      "es": "fuegos artificiales",
+      "note": "Se celebra a medianoche junto con música y conciertos.",
+      "prompt": "¿Qué espectáculo de luces es habitual en algunas ciudades durante la Passagem de Ano?",
+      "alternates": []
+    },
+    {
+      "id": "nat-051",
+      "topic": "natal_tradicoes",
+      "pt": "champanhe ou espumante",
+      "es": "champán o vino espumoso",
+      "note": "Una de las costumbres citadas para el cambio de año.",
+      "prompt": "¿Con qué bebida se brinda según la lectura durante la Passagem de Ano?",
+      "alternates": []
+    },
+    {
+      "id": "nat-052",
+      "topic": "natal_tradicoes",
+      "pt": "roupa interior azul",
+      "es": "ropa interior azul",
+      "note": "El texto lo presenta como tradición popular, no como hecho demostrado.",
+      "prompt": "¿Qué prenda y color se asocian popularmente con la buena suerte en Año Nuevo?",
+      "alternates": []
+    },
+    {
+      "id": "nat-053",
+      "topic": "natal_tradicoes",
+      "pt": "abraços e beijinhos",
+      "es": "abrazos y besos",
+      "note": "Son las muestras citadas en la lectura.",
+      "prompt": "¿Qué muestras de afecto se dan a familiares y amigos al llegar el Año Nuevo?",
+      "alternates": []
+    },
+    {
+      "id": "nat-054",
+      "topic": "natal_tradicoes",
+      "pt": "à meia-noite",
+      "es": "a medianoche",
+      "note": "Se trata del comienzo del nuevo año.",
+      "prompt": "¿A qué hora se comen tradicionalmente las doce pasas? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-055",
+      "topic": "natal_tradicoes",
+      "pt": "de porta em porta",
+      "es": "de puerta en puerta",
+      "note": "Visitan casas para cantar y desear un buen año.",
+      "prompt": "¿Cómo van los cantores de las Janeiras por las calles? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-056",
+      "topic": "natal_tradicoes",
+      "pt": "um lugar vazio à mesa",
+      "es": "un sitio vacío en la mesa",
+      "note": "Se describe como costumbre de algunas familias, no como regla universal.",
+      "prompt": "¿Qué se deja en algunas familias para recordar a los familiares fallecidos durante la Consoada?",
+      "alternates": []
+    },
+    {
+      "id": "nat-057",
+      "topic": "natal_tradicoes",
+      "pt": "de geração em geração",
+      "es": "de generación en generación",
+      "note": "El texto menciona la transmisión familiar.",
+      "prompt": "¿Cómo se transmiten algunas recetas tradicionales navideñas? (Portugués)",
+      "alternates": []
+    },
+    {
+      "id": "nat-058",
+      "topic": "natal_tradicoes",
+      "pt": "um presépio",
+      "es": "un belén / nacimiento",
+      "note": "Algunos presépios pueden tener cientos de figuras.",
+      "prompt": "¿Qué se puede montar en casa, en una plaza o en una iglesia para representar el nacimiento de Jesús?",
+      "alternates": []
+    },
+    {
+      "id": "nat-059",
+      "topic": "natal_definicoes",
+      "pt": "árvore de Natal",
+      "es": "árbol de Navidad",
+      "note": "Definição 01 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Planta decorada com luzes e bolas durante o Natal.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Planta decorada com luzes e bolas durante o Natal.",
+      "sourceOrder": 1
+    },
+    {
+      "id": "nat-060",
+      "topic": "natal_definicoes",
+      "pt": "presente",
+      "es": "regalo",
+      "note": "Definição 02 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Objeto que damos a alguém numa ocasião especial.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Objeto que damos a alguém numa ocasião especial.",
+      "sourceOrder": 2
+    },
+    {
+      "id": "nat-061",
+      "topic": "natal_definicoes",
+      "pt": "Pai Natal",
+      "es": "Papá Noel",
+      "note": "Definição 03 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Homem simpático que, segundo a tradição, traz presentes às crianças.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Homem simpático que, segundo a tradição, traz presentes às crianças.",
+      "sourceOrder": 3
+    },
+    {
+      "id": "nat-062",
+      "topic": "natal_definicoes",
+      "pt": "rena",
+      "es": "reno",
+      "note": "Definição 04 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Animal que puxa o trenó do Pai Natal.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Animal que puxa o trenó do Pai Natal.",
+      "sourceOrder": 4
+    },
+    {
+      "id": "nat-063",
+      "topic": "natal_definicoes",
+      "pt": "trenó",
+      "es": "trineo",
+      "note": "Definição 05 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Veículo que desliza na neve.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Veículo que desliza na neve.",
+      "sourceOrder": 5
+    },
+    {
+      "id": "nat-064",
+      "topic": "natal_definicoes",
+      "pt": "neve",
+      "es": "nieve",
+      "note": "Definição 06 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Pequenos flocos brancos e frios que caem do céu.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Pequenos flocos brancos e frios que caem do céu.",
+      "sourceOrder": 6
+    },
+    {
+      "id": "nat-065",
+      "topic": "natal_definicoes",
+      "pt": "boneco de neve",
+      "es": "muñeco de nieve",
+      "note": "Definição 07 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Figura feita com bolas de neve.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Figura feita com bolas de neve.",
+      "sourceOrder": 7
+    },
+    {
+      "id": "nat-066",
+      "topic": "natal_definicoes",
+      "pt": "estrela",
+      "es": "estrella",
+      "note": "Definição 08 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Forma que muitas pessoas colocam no topo da árvore.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Forma que muitas pessoas colocam no topo da árvore.",
+      "sourceOrder": 8
+    },
+    {
+      "id": "nat-067",
+      "topic": "natal_definicoes",
+      "pt": "luzes",
+      "es": "luces",
+      "note": "Definição 09 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Pequenas lâmpadas que decoram casas e árvores.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Pequenas lâmpadas que decoram casas e árvores.",
+      "sourceOrder": 9
+    },
+    {
+      "id": "nat-068",
+      "topic": "natal_definicoes",
+      "pt": "bolas de Natal",
+      "es": "bolas navideñas",
+      "note": "Definição 10 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Decorações redondas e coloridas para a árvore.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Decorações redondas e coloridas para a árvore.",
+      "sourceOrder": 10
+    },
+    {
+      "id": "nat-069",
+      "topic": "natal_definicoes",
+      "pt": "grinalda",
+      "es": "guirnalda",
+      "note": "Definição 11 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Decoração redonda, muitas vezes feita de ramos, para a porta.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Decoração redonda, muitas vezes feita de ramos, para a porta.",
+      "sourceOrder": 11
+    },
+    {
+      "id": "nat-070",
+      "topic": "natal_definicoes",
+      "pt": "presépio",
+      "es": "belén / nacimiento",
+      "note": "Definição 12 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Representação do nascimento de Jesus.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Representação do nascimento de Jesus.",
+      "sourceOrder": 12
+    },
+    {
+      "id": "nat-071",
+      "topic": "natal_definicoes",
+      "pt": "anjo",
+      "es": "ángel",
+      "note": "Definição 13 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Ser com asas que aparece em muitas histórias de Natal.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Ser com asas que aparece em muitas histórias de Natal.",
+      "sourceOrder": 13
+    },
+    {
+      "id": "nat-072",
+      "topic": "natal_definicoes",
+      "pt": "sino",
+      "es": "campana",
+      "note": "Definição 14 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Objeto que faz «din-don» quando se toca.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Objeto que faz «din-don» quando se toca.",
+      "sourceOrder": 14
+    },
+    {
+      "id": "nat-073",
+      "topic": "natal_definicoes",
+      "pt": "vela",
+      "es": "vela",
+      "note": "Definição 15 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Objeto que ilumina quando está escuro.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Objeto que ilumina quando está escuro.",
+      "sourceOrder": 15
+    },
+    {
+      "id": "nat-074",
+      "topic": "natal_definicoes",
+      "pt": "cartão de Natal",
+      "es": "tarjeta navideña",
+      "note": "Definição 16 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Mensagem escrita que enviamos para desejar boas festas.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Mensagem escrita que enviamos para desejar boas festas.",
+      "sourceOrder": 16
+    },
+    {
+      "id": "nat-075",
+      "topic": "natal_definicoes",
+      "pt": "ceia de Natal",
+      "es": "cena de Navidad",
+      "note": "Definição 17 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Refeição especial da noite de 24 de dezembro.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Refeição especial da noite de 24 de dezembro.",
+      "sourceOrder": 17
+    },
+    {
+      "id": "nat-076",
+      "topic": "natal_definicoes",
+      "pt": "bacalhau",
+      "es": "bacalao",
+      "note": "Definição 18 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Peixe muito tradicional na ceia de Natal em Portugal.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Peixe muito tradicional na ceia de Natal em Portugal.",
+      "sourceOrder": 18
+    },
+    {
+      "id": "nat-077",
+      "topic": "natal_definicoes",
+      "pt": "rabanadas",
+      "es": "torrijas",
+      "note": "Definição 19 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Doce feito com pão, leite, ovos e açúcar.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Doce feito com pão, leite, ovos e açúcar.",
+      "sourceOrder": 19
+    },
+    {
+      "id": "nat-078",
+      "topic": "natal_definicoes",
+      "pt": "bolo-rei",
+      "es": "pastel navideño portugués",
+      "note": "Definição 20 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Bolo redondo com frutas cristalizadas e frutos secos.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Bolo redondo com frutas cristalizadas e frutos secos.",
+      "sourceOrder": 20
+    },
+    {
+      "id": "nat-079",
+      "topic": "natal_definicoes",
+      "pt": "chocolate quente",
+      "es": "chocolate caliente",
+      "note": "Definição 21 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Bebida doce e quente feita com chocolate.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Bebida doce e quente feita com chocolate.",
+      "sourceOrder": 21
+    },
+    {
+      "id": "nat-080",
+      "topic": "natal_definicoes",
+      "pt": "meias",
+      "es": "calcetines",
+      "note": "Definição 22 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Peças de roupa que aquecem os pés; às vezes ficam penduradas na lareira.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Peças de roupa que aquecem os pés; às vezes ficam penduradas na lareira.",
+      "sourceOrder": 22
+    },
+    {
+      "id": "nat-081",
+      "topic": "natal_definicoes",
+      "pt": "lareira",
+      "es": "chimenea (hogar)",
+      "note": "Definição 23 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Lugar da casa onde fazemos fogo para aquecer.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Lugar da casa onde fazemos fogo para aquecer.",
+      "sourceOrder": 23
+    },
+    {
+      "id": "nat-082",
+      "topic": "natal_definicoes",
+      "pt": "coroa de Natal",
+      "es": "corona de Navidad",
+      "note": "Definição 24 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Decoração em forma de círculo, muitas vezes colocada na porta.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Decoração em forma de círculo, muitas vezes colocada na porta.",
+      "sourceOrder": 24
+    },
+    {
+      "id": "nat-083",
+      "topic": "natal_definicoes",
+      "pt": "embrulho",
+      "es": "papel de regalo / envoltorio",
+      "note": "Definição 25 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Papel que usamos para cobrir um presente.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Papel que usamos para cobrir um presente.",
+      "sourceOrder": 25
+    },
+    {
+      "id": "nat-084",
+      "topic": "natal_definicoes",
+      "pt": "fita",
+      "es": "lazo / cinta",
+      "note": "Definição 26 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Tira decorativa que usamos para enfeitar um presente.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Tira decorativa que usamos para enfeitar um presente.",
+      "sourceOrder": 26
+    },
+    {
+      "id": "nat-085",
+      "topic": "natal_definicoes",
+      "pt": "lista de desejos",
+      "es": "lista de deseos",
+      "note": "Definição 27 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Papel onde escrevemos aquilo que gostaríamos de receber.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Papel onde escrevemos aquilo que gostaríamos de receber.",
+      "sourceOrder": 27
+    },
+    {
+      "id": "nat-086",
+      "topic": "natal_definicoes",
+      "pt": "família",
+      "es": "familia",
+      "note": "Definição 28 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Pessoas com quem muitas vezes celebramos o Natal.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Pessoas com quem muitas vezes celebramos o Natal.",
+      "sourceOrder": 28
+    },
+    {
+      "id": "nat-087",
+      "topic": "natal_definicoes",
+      "pt": "amigos",
+      "es": "amigos",
+      "note": "Definição 29 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Pessoas de quem gostamos e com quem partilhamos momentos.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Pessoas de quem gostamos e com quem partilhamos momentos.",
+      "sourceOrder": 29
+    },
+    {
+      "id": "nat-088",
+      "topic": "natal_definicoes",
+      "pt": "canção de Natal",
+      "es": "canción navideña",
+      "note": "Definição 30 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Música que cantamos nesta época do ano.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Música que cantamos nesta época do ano.",
+      "sourceOrder": 30
+    },
+    {
+      "id": "nat-089",
+      "topic": "natal_definicoes",
+      "pt": "noite de Natal",
+      "es": "Nochebuena",
+      "note": "Definição 31 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Noite de 24 de dezembro.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Noite de 24 de dezembro.",
+      "sourceOrder": 31
+    },
+    {
+      "id": "nat-090",
+      "topic": "natal_definicoes",
+      "pt": "manhã de Natal",
+      "es": "mañana de Navidad",
+      "note": "Definição 32 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Manhã de 25 de dezembro.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Manhã de 25 de dezembro.",
+      "sourceOrder": 32
+    },
+    {
+      "id": "nat-091",
+      "topic": "natal_definicoes",
+      "pt": "frio",
+      "es": "frío",
+      "note": "Definição 33 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«O contrário de calor.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "O contrário de calor.",
+      "sourceOrder": 33
+    },
+    {
+      "id": "nat-092",
+      "topic": "natal_definicoes",
+      "pt": "inverno",
+      "es": "invierno",
+      "note": "Definição 34 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Estação do ano em que celebramos o Natal.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Estação do ano em que celebramos o Natal.",
+      "sourceOrder": 34
+    },
+    {
+      "id": "nat-093",
+      "topic": "natal_definicoes",
+      "pt": "férias",
+      "es": "vacaciones",
+      "note": "Definição 35 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Dias em que não temos aulas ou trabalho.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Dias em que não temos aulas ou trabalho.",
+      "sourceOrder": 35
+    },
+    {
+      "id": "nat-094",
+      "topic": "natal_definicoes",
+      "pt": "caminho de luzes",
+      "es": "camino de luces",
+      "note": "Definição 36 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Decoração luminosa que vemos em ruas e jardins.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Decoração luminosa que vemos em ruas e jardins.",
+      "sourceOrder": 36
+    },
+    {
+      "id": "nat-095",
+      "topic": "natal_definicoes",
+      "pt": "chaminé",
+      "es": "chimenea (conducto de humos)",
+      "note": "Definição 37 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Parte da casa por onde sai o fumo da lareira.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Parte da casa por onde sai o fumo da lareira.",
+      "sourceOrder": 37
+    },
+    {
+      "id": "nat-096",
+      "topic": "natal_definicoes",
+      "pt": "duende",
+      "es": "duende",
+      "note": "Definição 38 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Pequena personagem fantástica que ajuda o Pai Natal.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Pequena personagem fantástica que ajuda o Pai Natal.",
+      "sourceOrder": 38
+    },
+    {
+      "id": "nat-097",
+      "topic": "natal_definicoes",
+      "pt": "saco de presentes",
+      "es": "saco de regalos",
+      "note": "Definição 39 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Saco grande onde o Pai Natal transporta os presentes.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Saco grande onde o Pai Natal transporta os presentes.",
+      "sourceOrder": 39
+    },
+    {
+      "id": "nat-098",
+      "topic": "natal_definicoes",
+      "pt": "boas festas",
+      "es": "felices fiestas",
+      "note": "Definição 40 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Expressão que usamos para desejar um bom Natal e um bom Ano Novo.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Expressão que usamos para desejar um bom Natal e um bom Ano Novo.",
+      "sourceOrder": 40
+    },
+    {
+      "id": "nat-099",
+      "topic": "natal_definicoes",
+      "pt": "Feliz Natal",
+      "es": "Feliz Navidad",
+      "note": "Definição 41 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Expressão que usamos para desejar um Natal feliz.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Expressão que usamos para desejar um Natal feliz.",
+      "sourceOrder": 41
+    },
+    {
+      "id": "nat-100",
+      "topic": "natal_definicoes",
+      "pt": "Ano Novo",
+      "es": "Año Nuevo",
+      "note": "Definição 42 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Celebração do início de um novo ano.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Celebração do início de um novo ano.",
+      "sourceOrder": 42
+    },
+    {
+      "id": "nat-101",
+      "topic": "natal_definicoes",
+      "pt": "fogo de artifício",
+      "es": "fuegos artificiales",
+      "note": "Definição 43 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Luzes coloridas que explodem no céu em festas.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Luzes coloridas que explodem no céu em festas.",
+      "sourceOrder": 43
+    },
+    {
+      "id": "nat-102",
+      "topic": "natal_definicoes",
+      "pt": "campainha",
+      "es": "timbre",
+      "note": "Definição 44 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Pequeno objeto que faz som para anunciar uma visita.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Pequeno objeto que faz som para anunciar uma visita.",
+      "sourceOrder": 44
+    },
+    {
+      "id": "nat-103",
+      "topic": "natal_definicoes",
+      "pt": "paz",
+      "es": "paz",
+      "note": "Definição 45 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Sentimento de tranquilidade, sem conflitos.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Sentimento de tranquilidade, sem conflitos.",
+      "sourceOrder": 45
+    },
+    {
+      "id": "nat-104",
+      "topic": "natal_definicoes",
+      "pt": "alegria",
+      "es": "alegría",
+      "note": "Definição 46 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Sentimento de felicidade.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Sentimento de felicidade.",
+      "sourceOrder": 46
+    },
+    {
+      "id": "nat-105",
+      "topic": "natal_definicoes",
+      "pt": "generosidade",
+      "es": "generosidad",
+      "note": "Definição 47 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Vontade de partilhar e ajudar os outros.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Vontade de partilhar e ajudar os outros.",
+      "sourceOrder": 47
+    },
+    {
+      "id": "nat-106",
+      "topic": "natal_definicoes",
+      "pt": "surpresa",
+      "es": "sorpresa",
+      "note": "Definição 48 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Algo inesperado que nos deixa admirados.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Algo inesperado que nos deixa admirados.",
+      "sourceOrder": 48
+    },
+    {
+      "id": "nat-107",
+      "topic": "natal_definicoes",
+      "pt": "tradição",
+      "es": "tradición",
+      "note": "Definição 49 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Costume que se repete todos os anos.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Costume que se repete todos os anos.",
+      "sourceOrder": 49
+    },
+    {
+      "id": "nat-108",
+      "topic": "natal_definicoes",
+      "pt": "decoração",
+      "es": "decoración",
+      "note": "Definição 50 da folha de vocabulário de Natal.",
+      "prompt": "Que palavra corresponde a esta definição?\n«Objetos que usamos para tornar um espaço mais bonito.»",
+      "alternates": [],
+      "kind": "natal-definition",
+      "definition": "Objetos que usamos para tornar um espaço mais bonito.",
+      "sourceOrder": 50
     }
   ]
 };
